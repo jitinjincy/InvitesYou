@@ -66,12 +66,11 @@
     }
 
     .monogram-badge span {
-      font-family: var(--font-display);
-      font-size: 1.4rem;
-      letter-spacing: 0.15em;
-      color: var(--accent-gold);
-      font-weight: 500;
-      margin-left: 2px;
+      width: 48px;
+      height: 36px;
+      background-color: var(--accent-gold);
+      -webkit-mask: url("monogram.svg") center / contain no-repeat;
+      mask: url("monogram.svg") center / contain no-repeat;
     }
 
     .eyebrow {
@@ -385,7 +384,7 @@
     
     <!-- Monogram -->
     <div class="monogram-badge">
-      <span id="uiMonogram"></span>
+      <span id="uiMonogram" lang="en" role="img" aria-label="JJ"></span>
     </div>
 
     <!-- Eyebrow & Names -->
@@ -496,7 +495,7 @@
   <script>
     function renderPage(cfg) {
       document.getElementById('docTitle').textContent = cfg.pageTitle;
-      document.getElementById('uiMonogram').textContent = cfg.monogram;
+      document.getElementById('uiMonogram').setAttribute('aria-label', cfg.monogram);
       document.getElementById('uiEyebrow').textContent = cfg.eyebrow;
       document.getElementById('uiGroom').textContent = cfg.groom;
       document.getElementById('uiBride').textContent = cfg.bride;
