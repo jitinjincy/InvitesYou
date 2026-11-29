@@ -303,6 +303,7 @@
     }
 
     .venue-address {
+      white-space: pre-line;
       font-size: 1rem;
       color: var(--ink-soft);
       line-height: 1.6;
@@ -490,6 +491,7 @@
   </main>
 
   <!-- Configuration JSON and Scripts -->
+  <script src="invitation-calendar.js"></script>
   <script>
     const WEDDING_CONFIG = {
       pageTitle: "Jitin & Jincy invites you",
@@ -527,7 +529,7 @@
       ],
       venue: {
         name: "Sacred Heart Church",
-        addressHtml: "Karimpanakulam, Manimala<br>Kottayam District, Kerala 686544",
+        address: "Karimpanakulam, Manimala\nKottayam District, Kerala 686544",
         mapEmbedSrc: "https://maps.google.com/maps?q=Sacred+Heart+Church+Karimpanakulam+Manimala+Kerala&t=&z=14&ie=UTF8&iwloc=&output=embed",
         directionsUrl: "https://www.google.com/maps/search/?api=1&query=Sacred+Heart+Church+Karimpanakulam+Manimala"
       },
@@ -535,8 +537,6 @@
       calendar: {
         title: "Wedding: Jitin & Jincy",
         description: "Holy Mass at 10:30 AM followed by feast and family gathering.",
-        location: "Sacred Heart Church, Karimpanakulam, Manimala, Kerala 686544",
-        utcStartStr: "20270116T050000Z",
         utcEndStr: "20270116T113000Z"
       }
     };
@@ -551,7 +551,7 @@
       document.getElementById('uiDateMain').textContent = cfg.dateMain;
       document.getElementById('uiTimeSub').textContent = cfg.timeSub;
       document.getElementById('uiVenueName').textContent = cfg.venue.name;
-      document.getElementById('uiVenueAddress').innerHTML = cfg.venue.addressHtml;
+      document.getElementById('uiVenueAddress').textContent = cfg.venue.address;
       document.getElementById('uiMapFrame').src = cfg.venue.mapEmbedSrc;
       document.getElementById('uiDirectionsLink').href = cfg.venue.directionsUrl;
       document.getElementById('uiValediction').textContent = cfg.valediction;
@@ -584,12 +584,7 @@
         listEl.appendChild(li);
       });
 
-      const gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-        "&text=" + encodeURIComponent(cfg.calendar.title) +
-        "&dates=" + cfg.calendar.utcStartStr + "/" + cfg.calendar.utcEndStr +
-        "&details=" + encodeURIComponent(cfg.calendar.description) +
-        "&location=" + encodeURIComponent(cfg.calendar.location);
-      document.getElementById('googleCalBtn').href = gcal;
+      document.getElementById('googleCalBtn').href = getGoogleCalendarUrl(getCalendarEvent(cfg));
     }
 
     renderPage(WEDDING_CONFIG);
@@ -650,23 +645,7 @@
     });
 
     document.getElementById('icsDownloadBtn').addEventListener('click', function() {
-      const c = WEDDING_CONFIG.calendar;
-      const ics = [
-        'BEGIN:VCALENDAR',
-        'VERSION:2.0',
-        'PRODID:-//Wedding Invitation//EN',
-        'CALSCALE:GREGORIAN',
-        'METHOD:PUBLISH',
-        'BEGIN:VEVENT',
-        'DTSTART:' + c.utcStartStr,
-        'DTEND:' + c.utcEndStr,
-        'SUMMARY:' + c.title,
-        'DESCRIPTION:' + c.description.replace(/\n/g, '\\n'),
-        'LOCATION:' + c.location,
-        'STATUS:CONFIRMED',
-        'END:VEVENT',
-        'END:VCALENDAR'
-      ].join('\r\n');
+      const ics = createCalendarIcs(getCalendarEvent(WEDDING_CONFIG));
 
       const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8;' });
       const link = document.createElement('a');
