@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Spectral:wght@300;400;500&display=swap" rel="stylesheet">
-  <link href="invitation-footer.css" rel="stylesheet">
+  <link href="assets/css/invitation-footer.css" rel="stylesheet">
   
   <style>
     :root {
@@ -394,7 +394,7 @@
   </style>
 </head>
 <body>
-  <script src="wedding-sketch.js" defer></script>
+  <script src="assets/js/wedding-sketch.js" defer></script>
 
   <main class="invitation-wrapper">
     
@@ -410,8 +410,8 @@
               <path class="monogram-stroke monogram-stroke-swash" pathLength="1" d="M302 53C254 103 215 157 184 222C140 226 96 222 69 211C46 202 43 191 54 183" fill="none" stroke="white" stroke-width="10"/>
             </mask>
           </defs>
-          <use href="monogram.svg#monogram-main" mask="url(#monogram-main-reveal)"/>
-          <use href="monogram.svg#monogram-swash" mask="url(#monogram-swash-reveal)"/>
+          <use href="assets/svg/monogram.svg#monogram-main" mask="url(#monogram-main-reveal)"/>
+          <use href="assets/svg/monogram.svg#monogram-swash" mask="url(#monogram-swash-reveal)"/>
         </svg>
       </span>
     </div>
@@ -428,13 +428,13 @@
     <p class="invitation-note" id="uiNote"></p>
 
     <div class="sketch-options" aria-hidden="true">
-      <img data-src="wedding-sketch.svg" width="320" height="340" alt="">
+      <img data-src="assets/svg/wedding-sketch.svg" width="320" height="340" alt="">
       <noscript>
         <style>
           .sketch-options img[data-src] { display: none; }
           .monogram-stroke { stroke-dashoffset: 0; }
         </style>
-        <img src="wedding-sketch.svg" width="320" height="340" alt="">
+        <img src="assets/svg/wedding-sketch.svg" width="320" height="340" alt="">
       </noscript>
     </div>
 
@@ -522,13 +522,13 @@
   </main>
 
   <div class="footer-sketch" aria-hidden="true">
-    <img class="footer-backdrop" src="seating-backdrop.svg" alt="">
-    <img class="footer-couple" src="couple-sketch.svg" width="860" height="1550" alt="">
+    <img class="footer-backdrop" src="assets/svg/seating-backdrop.svg" alt="">
+    <img class="footer-couple" src="assets/svg/couple-sketch.svg" width="860" height="1550" alt="">
   </div>
 
   <!-- Configuration and Scripts -->
-  <script src="invitation-config.js"></script>
-  <script src="invitation-calendar.js"></script>
+  <script src="assets/js/invitation-config.js"></script>
+  <script src="assets/js/invitation-calendar.js"></script>
   <script>
     function renderPage(cfg) {
       document.getElementById('docTitle').textContent = cfg.pageTitle;
