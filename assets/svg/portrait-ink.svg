@@ -20,6 +20,20 @@
         100% { transform: scale(4); }
       }
     }
+
+    @media (max-width: 600px), (pointer: coarse) {
+      .ink-cloud {
+        filter: none;
+      }
+
+      .ink-bloom {
+        animation-duration: 3.5s;
+      }
+
+      .ink-bloom:nth-child(n + 4) {
+        display: none;
+      }
+    }
   </style>
   <defs>
     <filter id="portrait-ink-edge" x="-30%" y="-30%" width="160%" height="160%">
@@ -28,7 +42,7 @@
       <feGaussianBlur stdDeviation="3"/>
     </filter>
     <mask id="portrait-ink-reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%" style="mask-type: alpha">
-      <g fill="white" filter="url(#portrait-ink-edge)">
+      <g class="ink-cloud" fill="white" filter="url(#portrait-ink-edge)">
         <circle class="ink-bloom" cx="38%" cy="36%" r="18%"/>
         <circle class="ink-bloom" cx="61%" cy="58%" r="18%" style="animation-delay: 0.45s"/>
         <circle class="ink-bloom" cx="25%" cy="72%" r="18%" style="animation-delay: 0.9s"/>

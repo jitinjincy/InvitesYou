@@ -62,3 +62,10 @@ body::before {
     height: 740px;
   }
 }
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 600px),
+       (prefers-reduced-motion: no-preference) and (pointer: coarse) {
+  .has-ink-portrait .portrait-background object {
+    animation-duration: 4.4s;
+  }
+}
