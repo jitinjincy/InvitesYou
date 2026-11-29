@@ -1,0 +1,31 @@
+.footer-sketch {
+  --couple-width: min(140px, 40%);
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.footer-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: linear-gradient(#000, #000), url("couple-occlusion.svg");
+  mask-image: linear-gradient(#000, #000), url("couple-occlusion.svg");
+  -webkit-mask-size: 100% 100%, var(--couple-width) 100%;
+  mask-size: 100% 100%, var(--couple-width) 100%;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.footer-couple {
+  position: relative;
+  display: block;
+  width: var(--couple-width);
+  height: auto;
+  margin: 0 auto;
+}
