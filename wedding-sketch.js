@@ -1,13 +1,18 @@
 (function() {
-  const sketch = document.querySelector('.sketch-options img[data-src]');
+  const drawings = document.querySelectorAll('.sketch-options img[data-src], .monogram-badge');
 
-  if (sketch) {
+  if (drawings.length) {
     const observer = new IntersectionObserver(function(entries) {
-      if (entries.some(function(entry) { return entry.isIntersecting; })) {
-        sketch.src = sketch.dataset.src;
-        observer.disconnect();
-      }
+      entries.forEach(function(entry) {
+        if (!entry.isIntersecting) return;
+        if (entry.target.dataset.src) {
+          entry.target.src = entry.target.dataset.src;
+        } else {
+          entry.target.classList.add('is-drawing');
+        }
+        observer.unobserve(entry.target);
+      });
     });
-    observer.observe(sketch);
+    drawings.forEach(function(drawing) { observer.observe(drawing); });
   }
 })();

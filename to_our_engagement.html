@@ -65,12 +65,27 @@
       background-color: transparent;
     }
 
-    .monogram-badge span {
+    .monogram-badge svg {
+      display: block;
       width: 48px;
       height: 36px;
-      background-color: var(--accent-gold);
-      -webkit-mask: url("monogram.svg") center / contain no-repeat;
-      mask: url("monogram.svg") center / contain no-repeat;
+      fill: var(--accent-gold);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .monogram-stroke {
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+      }
+      .is-drawing .monogram-stroke {
+        animation: write-monogram 0.65s linear both;
+      }
+      .is-drawing .monogram-stroke-swash {
+        animation-delay: 0.65s;
+      }
+      @keyframes write-monogram {
+        to { stroke-dashoffset: 0; }
+      }
     }
 
     .eyebrow {
@@ -384,7 +399,20 @@
     
     <!-- Monogram -->
     <div class="monogram-badge">
-      <span id="uiMonogram" lang="en" role="img" aria-label="JJ"></span>
+      <span id="uiMonogram" lang="en" role="img" aria-label="JJ">
+        <svg viewBox="40 48 270 184" aria-hidden="true">
+          <defs>
+            <mask id="monogram-main-reveal" maskUnits="userSpaceOnUse" x="40" y="48" width="270" height="184">
+              <path class="monogram-stroke" pathLength="1" d="M135 88C130 65 158 59 186 67S248 79 275 65C238 107 205 155 180 213" fill="none" stroke="white" stroke-width="16"/>
+            </mask>
+            <mask id="monogram-swash-reveal" maskUnits="userSpaceOnUse" x="40" y="48" width="270" height="184">
+              <path class="monogram-stroke monogram-stroke-swash" pathLength="1" d="M302 53C254 103 215 157 184 222C140 226 96 222 69 211C46 202 43 191 54 183" fill="none" stroke="white" stroke-width="10"/>
+            </mask>
+          </defs>
+          <use href="monogram.svg#monogram-main" mask="url(#monogram-main-reveal)"/>
+          <use href="monogram.svg#monogram-swash" mask="url(#monogram-swash-reveal)"/>
+        </svg>
+      </span>
     </div>
 
     <!-- Eyebrow & Names -->
@@ -401,7 +429,10 @@
     <div class="sketch-options" aria-hidden="true">
       <img data-src="wedding-sketch.svg" width="320" height="340" alt="">
       <noscript>
-        <style>.sketch-options img[data-src] { display: none; }</style>
+        <style>
+          .sketch-options img[data-src] { display: none; }
+          .monogram-stroke { stroke-dashoffset: 0; }
+        </style>
         <img src="wedding-sketch.svg" width="320" height="340" alt="">
       </noscript>
     </div>
