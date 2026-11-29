@@ -3,7 +3,8 @@ function getCalendarEvent(cfg) {
   const start = Date.UTC(t.year, t.monthIndex, t.day, t.hourUtc, t.minuteUtc, t.secondUtc);
   return {
     title: cfg.calendar.title,
-    description: cfg.calendar.description + '\n\nMap: ' + cfg.venue.directionsUrl,
+    description: cfg.calendar.description + '\n\n' + (cfg.calendar.mapLabel || 'Map') + ': ' + cfg.venue.directionsUrl,
+    uidTitle: cfg.calendar.uidTitle || cfg.calendar.title,
     location: [cfg.venue.name, cfg.venue.address].filter(Boolean).join(', ').replace(/\n/g, ', '),
     url: cfg.venue.directionsUrl,
     start: new Date(start).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''),
@@ -41,7 +42,7 @@ function createCalendarIcs(event) {
     return result;
   }
 
-  const uid = event.start + '-' + encodeURIComponent(event.title) + '@invitesyou';
+  const uid = event.start + '-' + encodeURIComponent(event.uidTitle || event.title) + '@invitesyou';
   const timestamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   return [
     'BEGIN:VCALENDAR',

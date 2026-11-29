@@ -1,0 +1,87 @@
+.language-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--line-subtle);
+  border-radius: 50%;
+  background: var(--bg-cream);
+  color: var(--ink-charcoal);
+  font-family: 'Noto Serif Malayalam', Georgia, serif;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.language-toggle:hover,
+.language-toggle:focus-visible {
+  border-color: var(--ink-charcoal);
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+html:lang(ml) {
+  --font-display: 'Noto Serif Malayalam', serif;
+  --font-body: 'Noto Serif Malayalam', serif;
+}
+
+html:lang(ml) .couple-names {
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  line-height: 1.6;
+}
+
+html:lang(ml) .couple-names .ampersand {
+  font-size: 1.1rem;
+  font-style: normal;
+}
+
+html:lang(ml) .eyebrow,
+html:lang(ml) .date-main,
+html:lang(ml) .time-sub,
+html:lang(ml) .countdown-lbl,
+html:lang(ml) .toggle-cue,
+html:lang(ml) .btn-cal,
+html:lang(ml) .section-title,
+html:lang(ml) .btn-directions {
+  letter-spacing: normal;
+}
+
+html:lang(ml) .calendar-actions {
+  flex-wrap: wrap;
+}
+
+html:lang(ml) .invitation-note,
+html:lang(ml) .itinerary-sub,
+html:lang(ml) .valediction {
+  font-style: normal;
+}
+
+html:lang(ml) .itinerary-item {
+  gap: 1rem;
+}
+
+html:lang(ml) .itinerary-time {
+  width: 10rem;
+  min-width: 0;
+}
+
+html:lang(ml) .itinerary-details {
+  min-width: 0;
+}
+
+html:lang(ml) .countdown-grid {
+  gap: 0.5rem;
+}
+
+html:lang(ml) .countdown-cell {
+  min-width: 0;
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  html:lang(ml) .itinerary-time {
+    width: auto;
+  }
+}
