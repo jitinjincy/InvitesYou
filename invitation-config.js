@@ -1,0 +1,90 @@
+const WEDDING_CONFIG = {
+  pageTitle: "Jitin & Jincy invites you",
+  monogram: "JJ",
+  eyebrow: "Together with our families",
+  groom: "Jitin Jacob Gigi",
+  bride: "Jincy Mathew",
+  invitationNote: "invite you to celebrate the holy sacrament of our marriage and be part of our journey together.",
+  dateMain: "Saturday, January 16, 2027",
+  timeSub: "10:30 AM IST",
+  targetDateUtc: {
+    year: 2027,
+    monthIndex: 0,
+    day: 16,
+    hourUtc: 5,
+    minuteUtc: 0,
+    secondUtc: 0
+  },
+  itinerary: [
+    {
+      time: "10:30 AM",
+      title: "Ceremonial Holy Mass",
+      description: "Sacred matrimony blessing at Sacred Heart Church"
+    },
+    {
+      time: "1:00 PM",
+      title: "Traditional Feast",
+      description: "Celebratory Kerala wedding lunch"
+    },
+    {
+      time: "3:30 PM",
+      title: "Family Gathering",
+      description: "Evening tea, felicitations, and fellowship"
+    }
+  ],
+  venue: {
+    name: "Sacred Heart Church",
+    address: "Karimpanakulam, Manimala\nKottayam District, Kerala 686544",
+    mapEmbedSrc: "https://maps.google.com/maps?q=Sacred+Heart+Church+Karimpanakulam+Manimala+Kerala&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    directionsUrl: "https://www.google.com/maps/search/?api=1&query=Sacred+Heart+Church+Karimpanakulam+Manimala"
+  },
+  valediction: "We eagerly await celebrating this day in your gracious company.",
+  calendar: {
+    title: "Wedding: Jitin & Jincy",
+    description: "Holy Mass at 10:30 AM followed by feast and family gathering.",
+    utcEndStr: "20270116T113000Z"
+  }
+};
+
+const ENGAGEMENT_CONFIG = {
+  pageTitle: "Jitin & Jincy invites you",
+  monogram: "JJ",
+  eyebrow: "Together with our families",
+  groom: "Jitin Jacob Gigi",
+  bride: "Jincy Mathew",
+  invitationNote: "invite you to celebrate our engagement and be part of the beginning of our journey together.",
+  dateMain: "Monday, January 4, 2027",
+  timeSub: "11:30 AM IST",
+  targetDateUtc: {
+    year: 2027,
+    monthIndex: 0,
+    day: 4,
+    hourUtc: 6,
+    minuteUtc: 0,
+    secondUtc: 0
+  },
+  itinerary: [
+    {
+      time: "11:30 AM",
+      title: "Engagement Ceremony",
+      description: "Exchange of rings and blessings from our families"
+    },
+    {
+      time: "Afterwards",
+      title: "Lunch & Fellowship",
+      description: "Celebratory meal and time together with loved ones"
+    }
+  ],
+  venue: {
+    name: "Engagement Venue",
+    address: "",
+    mapEmbedSrc: "https://maps.google.com/maps?q=9.666223,77.160989&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    directionsUrl: "https://maps.app.goo.gl/UmCtaCRTNqYiM3xaA?g_st=aw"
+  },
+  valediction: "We eagerly await celebrating this day in your gracious company.",
+  calendar: {
+    title: "Engagement: Jitin & Jincy",
+    description: "Engagement ceremony at 11:30 AM followed by lunch and fellowship.",
+    utcEndStr: "20270104T090000Z"
+  }
+};
