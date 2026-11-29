@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      g > * {
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation: draw 0.12s ease-out both;
+      }
+      g > :nth-child(2) { animation-delay: 0.12s; }
+      g > :nth-child(3) { animation-delay: 0.24s; }
+      g > :nth-child(4) { animation-delay: 0.36s; }
+      g > :nth-child(5) { animation-delay: 0.48s; }
+      g > :nth-child(6) { animation-delay: 0.6s; }
+      g > :nth-child(7) { animation-delay: 0.72s; }
+      g > :nth-child(8) { animation-delay: 0.84s; }
+      g > :nth-child(9) { animation-delay: 0.96s; }
+      g > :nth-child(10) { animation-delay: 1.08s; }
+      g > :nth-child(11) { animation-delay: 1.2s; }
+      g > :nth-child(12) { animation-delay: 1.32s; }
+      g > :nth-child(13) { animation-delay: 1.44s; }
+      g > :nth-child(14) { animation-delay: 1.56s; }
+      g > :nth-child(15) { animation-delay: 1.68s; }
+      g > :nth-child(16) { animation-delay: 1.8s; }
+      @keyframes draw {
+        to { stroke-dashoffset: 0; }
+      }
+    }
+  </style>
+  <g fill="none" stroke="#a79782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="1" d="M75 240V141l85-69 85 69v99M66 145l94-78 94 78"/>
+    <path pathLength="1" d="M160 67V43m-8 9h16"/>
+    <path pathLength="1" d="M145 132v-12a15 15 0 0 1 30 0v12z"/>
+    <path pathLength="1" d="M139 211v-22a21 21 0 0 1 42 0v22"/>
+    <path pathLength="1" d="M57 241h42m122 0h42"/>
+
+    <circle pathLength="1" cx="124" cy="208" r="13"/>
+    <path pathLength="1" d="M111 204c1-11 20-16 26 0M117 221l-11 9-5 37 15 2 2 48m13 0 2-48 12-2-5-37-10-9"/>
+    <path pathLength="1" d="M117 221l7 10 6-10m-7 12v4m-5 80-5 4h13m5-4 5 4h-10"/>
+    <path pathLength="1" d="M108 232l-11 19-9-11m50 27 15 8"/>
+
+    <circle pathLength="1" cx="181" cy="208" r="13"/>
+    <path pathLength="1" d="M168 205c1-13 22-16 27 0m-1 0c6 4 9 10 8 16"/>
+    <path pathLength="1" d="M174 221l-10 10-5 31c-3 20-10 40-20 56 24 6 62 6 84 0-12-19-18-39-21-56l-5-31-10-10"/>
+    <path pathLength="1" d="M174 222l7 9 6-9m-23 12-8 30-7 10m48-40 12 23 8-8"/>
+    <path pathLength="1" d="M156 275l-4 2-4-3m32-33c-1 28-4 54-12 77m21-77c2 30 7 55 15 77"/>
+    <path pathLength="1" d="M215 244c-5-6 2-10 5-5 3-5 10-1 5 5l-5 5z"/>
+    <path pathLength="1" d="M99 325c39 3 82 3 122 0"/>
+  </g>
+</svg>

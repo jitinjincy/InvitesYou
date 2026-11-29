@@ -109,6 +109,17 @@
       line-height: 1.7;
     }
 
+    .sketch-options {
+      max-width: 240px;
+      margin: 0 auto 3rem;
+    }
+
+    .sketch-options img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
     .hairline-divider {
       height: 1px;
       background-color: var(--line-subtle);
@@ -367,6 +378,7 @@
   </style>
 </head>
 <body>
+  <script src="wedding-sketch.js" defer></script>
 
   <main class="invitation-wrapper">
     
@@ -385,6 +397,14 @@
     </h1>
 
     <p class="invitation-note" id="uiNote"></p>
+
+    <div class="sketch-options" aria-hidden="true">
+      <img data-src="wedding-sketch.svg" width="320" height="340" alt="">
+      <noscript>
+        <style>.sketch-options img[data-src] { display: none; }</style>
+        <img src="wedding-sketch.svg" width="320" height="340" alt="">
+      </noscript>
+    </div>
 
     <!-- Interactive Date / Countdown Box -->
     <div class="interactive-date-card" id="dateToggleCard" role="button" tabindex="0">
