@@ -1,4 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 450 860 1550">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .groom-head {
+        transform-box: view-box;
+        transform-origin: 321px 918px;
+        animation: groom-nod 4.8s ease-in-out infinite;
+      }
+      .bride-head {
+        transform-box: view-box;
+        transform-origin: 677px 911px;
+        animation: bride-nod 4.8s ease-in-out -2.4s infinite;
+      }
+      .talking-mouth {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: conversation 4.8s ease-in-out infinite;
+      }
+      .bride-head .talking-mouth {
+        animation-delay: -2.4s;
+      }
+      @keyframes groom-nod {
+        0%, 45%, 100% { transform: rotate(0deg); }
+        12%, 34% { transform: rotate(1.5deg); }
+        23%, 70% { transform: rotate(-0.6deg); }
+      }
+      @keyframes bride-nod {
+        0%, 45%, 100% { transform: rotate(0deg); }
+        12%, 34% { transform: rotate(-1.5deg); }
+        23%, 70% { transform: rotate(0.6deg); }
+      }
+      @keyframes conversation {
+        0%, 8%, 18%, 28%, 40%, 100% { transform: scaleY(0.2); }
+        4%, 14%, 24%, 34% { transform: scaleY(1.5); }
+      }
+    }
+  </style>
   <defs>
     <pattern id="hair-pencil" width="18" height="25" patternUnits="userSpaceOnUse">
       <path d="M-3 26Q10 10 22-5M12 30l11-14" fill="none" stroke="#73572e" stroke-width="2" opacity=".65"/>
@@ -12,12 +48,16 @@
   </defs>
   <g fill="none" stroke="#73572e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
     <!-- Groom -->
+    <g class="groom-head">
     <path fill="url(#hair-pencil)" d="M214 867Q190 848 179 824Q164 802 174 780Q161 759 173 738Q165 717 180 702Q184 688 205 683Q214 660 240 654Q277 639 307 651Q328 644 341 664Q358 685 349 703Q345 711 297 716Q299 735 317 744Q307 762 309 788L263 798Q240 800 244 818Q250 837 264 840L250 853Q245 871 230 867Z"/>
     <path d="M349 707Q369 739 371 770L393 792Q404 801 382 805L380 817Q398 831 397 848Q400 867 380 874L348 877Q326 890 321 918"/>
     <path fill="url(#beard-pencil)" stroke-width="3" d="M283 811Q299 825 313 821L337 826Q347 809 364 805L381 814Q372 826 367 830Q394 829 397 846Q406 866 383 875Q351 884 327 874L275 855Z"/>
     <path stroke-width="3" d="M246 800Q265 793 285 808Q300 820 282 833Q266 849 250 831Q238 817 246 800M260 806l11 11-5 7M343 758q9-13 18-6"/>
     <path stroke-width="4" d="M243 800L362 773M355 774q9-5 17-2l2 30q-7 7-17 0Z"/>
-    <path stroke-width="2.8" d="M363 813q8-7 16-4M371 836l15 1M215 869l-23 12Q222 931 280 940Q307 939 321 918"/>
+    <path stroke-width="2.8" d="M363 813q8-7 16-4"/>
+    <path class="talking-mouth" stroke-width="2.8" d="M371 836Q379 832 386 837Q379 842 371 836Z"/>
+    </g>
+    <path stroke-width="2.8" d="M215 869l-23 12Q222 931 280 940Q307 939 321 918"/>
     <path d="M192 882Q140 910 83 954Q58 985 62 1045L77 1190Q74 1234 100 1272Q128 1318 163 1353"/>
     <path d="M344 878Q399 892 447 917Q466 936 474 994L489 1124Q507 1261 498 1369Q466 1382 432 1370"/>
     <path d="M84 958Q117 963 137 1004Q155 1050 157 1119L169 1234"/>
@@ -38,11 +78,14 @@
     <path d="M383 1947Q430 1933 484 1952Q489 1940 485 1924M366 1975Q397 1946 435 1954Q460 1963 483 1964M368 2000Q380 1977 407 1973Q439 1964 468 1981M492 1950Q534 1931 565 1957L587 1986"/>
 
     <!-- Bride -->
+    <g class="bride-head">
     <path fill="url(#hair-sweep)" d="M626 718Q647 688 687 687Q734 679 770 708Q797 735 803 788Q813 832 787 864L771 877Q755 880 745 863Q728 842 721 812Q687 790 674 760L654 714Z"/>
     <path d="M649 714Q635 739 620 773Q614 790 588 808Q584 816 608 817L604 844Q595 870 616 875Q644 880 666 869"/>
     <path stroke-width="3.2" d="M622 773Q640 777 639 795Q638 816 625 817Q610 817 609 796Q607 780 622 773ZM601 768q-11 5-8 27l14 4M605 785l5 3M639 785l64 19"/>
     <path stroke-width="3" d="M622 765q12 0 22 14M704 800q17-15 30 0q7 21-8 34q-13 8-20-5M716 805l6 7-5 9M711 833l1 3"/>
-    <path stroke-width="3" d="M608 833q10-3 22 1q-8 9-23 8M614 853q16 5 29-1"/>
+    <path class="talking-mouth" stroke-width="3" d="M608 833q10-3 22 1q-8 9-23 8Z"/>
+    <path stroke-width="3" d="M614 853q16 5 29-1"/>
+    </g>
     <path d="M666 869L677 911M748 865Q764 879 768 899Q757 930 728 941Q691 956 659 933Q630 916 628 883"/>
     <path stroke-width="3" d="M629 881Q630 937 687 955Q745 967 777 918L785 902M747 871q6-10 15-5q10-5 17 5q-3 16-14 19q-15-4-18-19ZM763 889l-11 25m22-25 20 30"/>
     <path d="M628 881Q579 896 543 927Q519 977 505 1044L493 1138Q503 1155 527 1158"/>
