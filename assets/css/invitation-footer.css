@@ -1,5 +1,5 @@
 .footer-sketch {
-  --couple-width: min(140px, 40%);
+  --couple-width: min(110px, 32%);
   position: relative;
   width: 100%;
   overflow: hidden;
