@@ -28,7 +28,9 @@
     byId(id).textContent = value;
   });
   byId('uiMonogram').setAttribute('aria-label', config.monogram);
-  byId('uiMapFrame').src = config.venue.mapEmbedSrc;
+  byId('uiVenueMap').alt = config.venue.mapSketchAlt;
+  byId('uiVenueMap').src = config.venue.mapSketchSrc;
+  byId('uiMapLink').href = config.venue.directionsUrl;
   byId('uiDirectionsLink').href = config.venue.directionsUrl;
   byId('googleCalBtn').href = getGoogleCalendarUrl(calendarEvent);
 

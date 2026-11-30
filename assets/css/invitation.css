@@ -331,23 +331,25 @@ body {
   margin-bottom: var(--space-content);
 }
 
-.map-frame-wrapper {
-  border: none;
-  overflow: hidden;
-  margin-bottom: var(--space-content);
-  height: 280px;
-  background: transparent;
-  mix-blend-mode: multiply;
-  pointer-events: none;
-  -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
-  mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
+.venue-locator {
+  max-width: 560px;
+  margin: 0 auto var(--space-content);
 }
 
-.map-frame-wrapper iframe {
+.venue-locator a {
+  display: block;
+  border-radius: 2px;
+}
+
+.venue-locator a:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 4px;
+}
+
+.venue-locator img {
+  display: block;
   width: 100%;
-  height: 100%;
-  border: 0;
-  filter: grayscale(100%) contrast(150%) brightness(110%);
+  height: auto;
 }
 
 .btn-directions {

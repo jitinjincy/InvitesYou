@@ -42,7 +42,8 @@ const WEDDING_CONFIG = {
   venue: {
     name: "Sacred Heart Church",
     address: "Karimpanakulam, Manimala\nKottayam District, Kerala 686544",
-    mapEmbedSrc: "https://maps.google.com/maps?q=Sacred+Heart+Church+Karimpanakulam+Manimala+Kerala&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    mapSketchSrc: "assets/svg/wedding-locator.svg",
+    mapSketchAlt: "Illustrated area locator for Sacred Heart Church, Karimpanakulam, showing Manimala, Ponthanpuzha and the direction towards Ranni / Erumeli. Not to scale.",
     directionsUrl: "https://www.google.com/maps/search/?api=1&query=Sacred+Heart+Church+Karimpanakulam+Manimala"
   },
   calendar: {
@@ -81,7 +82,8 @@ const ENGAGEMENT_CONFIG = {
     name: "Engagement Venue",
     address: "",
     addressDisplay: "Open the map for exact location",
-    mapEmbedSrc: "https://maps.google.com/maps?q=9.666223,77.160989&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    mapSketchSrc: "assets/svg/engagement-locator.svg",
+    mapSketchAlt: "Illustrated area locator for the engagement venue in Anakkara, showing Puttady, Chellarcovil and the direction towards Kumily. Not to scale.",
     directionsUrl: "https://maps.app.goo.gl/UmCtaCRTNqYiM3xaA?g_st=aw"
   },
   calendar: {
