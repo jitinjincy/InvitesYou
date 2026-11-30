@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 450 860 1550">
   <style>
+    svg > g path:not(#shirt-print),
+    svg > g ellipse {
+      vector-effect: non-scaling-stroke;
+      stroke-width: 1.125px;
+    }
+
+    svg > g path[stroke-width],
+    svg > g ellipse[stroke-width] {
+      stroke-width: 0.75px;
+    }
+
     @media (prefers-reduced-motion: no-preference) {
       .groom-head {
         transform-box: view-box;

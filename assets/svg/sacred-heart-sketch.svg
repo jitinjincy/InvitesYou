@@ -27,21 +27,21 @@
       }
     }
   </style>
-  <g id="drawing" fill="none" stroke="#a79782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="4">
+  <g id="drawing" fill="none" stroke="#73572e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
       <path pathLength="1" d="M509 226v33"/>
       <path pathLength="1" d="M501 234h16"/>
-      <path pathLength="1" d="M420 305l70-43h64l38 74-11 2-28-37-110 25z"/>
-      <path pathLength="1" d="M420 305l134-43"/>
-      <path pathLength="1" d="M443 326l-5 137"/>
-      <path pathLength="1" d="M553 301v184"/>
-      <path pathLength="1" d="M581 338l-4 59"/>
+      <path pathLength="1" d="M420 305Q454 282 490 262q33-1 64 0Q574 298 592 336l-11 2q-15-20-28-37Q496 312 443 326Z"/>
+      <path pathLength="1" d="M420 305Q487 281 554 262"/>
+      <path pathLength="1" d="M443 326Q439 395 438 463"/>
+      <path pathLength="1" d="M553 301Q555 393 553 485"/>
+      <path pathLength="1" d="M581 338q-1 31-4 59"/>
       <path pathLength="1" d="M435 375q55-22 118-23l22 30"/>
       <path pathLength="1" d="M434 385q56-19 120-22l22 31"/>
-      <path pathLength="1" d="M455 334l76-18v35l-77 20z"/>
-      <path pathLength="1" d="M456 395l76-14 1 51-79 18z"/>
+      <path pathLength="1" d="M455 334q38-10 76-18l1 35q-40 9-78 20Z"/>
+      <path pathLength="1" d="M456 395q38-8 76-14l1 51q-40 10-79 18Z"/>
     </g>
-    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="4">
+    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
       <path pathLength="1" d="M369 410l32-28 37 16"/>
       <path pathLength="1" d="M379 416l57-10"/>
       <path pathLength="1" d="M384 422v73l40-6"/>
@@ -57,18 +57,18 @@
       <path pathLength="1" d="M671 304v20"/>
       <path pathLength="1" d="M664 310h14"/>
     </g>
-    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="4">
-      <path pathLength="1" d="M438 457l-63 62 185-10 187 5-190-122"/>
-      <path pathLength="1" d="M557 392l57 116"/>
-      <path pathLength="1" d="M375 519l-4 10 189-10 187 6v-11"/>
-      <path pathLength="1" d="M412 500l63-57 79 51z"/>
-      <path pathLength="1" d="M425 494l50-42 67 38"/>
+    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
+      <path pathLength="1" d="M438 457q-32 30-63 62Q467 512 560 509q94 0 187 5Q651 452 557 392"/>
+      <path pathLength="1" d="M557 392q26 59 57 116"/>
+      <path pathLength="1" d="M375 519l-4 10q96-7 189-10 94 0 187 6v-11"/>
+      <path pathLength="1" d="M412 500q31-30 63-57 40 24 79 51Q482 496 412 500Z"/>
+      <path pathLength="1" d="M425 494q24-23 50-42 34 19 67 38"/>
       <path pathLength="1" d="M475 462v19"/>
       <path pathLength="1" d="M466 471h18"/>
       <path pathLength="1" d="M469 464l12 14"/>
       <path pathLength="1" d="M481 464l-12 14"/>
     </g>
-    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="4">
+    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
       <path pathLength="1" d="M391 532l-1 69h13l1-71"/>
       <path pathLength="1" d="M417 530l-2 72h14l1-73"/>
       <path pathLength="1" d="M548 521l-2 86h12l2-87"/>
@@ -76,20 +76,20 @@
       <path pathLength="1" d="M447 589v-31q0-20 15-18v49z"/>
       <path pathLength="1" d="M667 582v-32q0-25 22-19v51z"/>
     </g>
-    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="4">
+    <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
       <path pathLength="1" d="M381 602l79 3"/>
       <path pathLength="1" d="M724 597h24"/>
       <path pathLength="1" d="M378 612l74 3"/>
       <path pathLength="1" d="M716 611l34-5"/>
     </g>
 
-    <circle pathLength="1" cx="124" cy="208" r="13"/>
-    <path pathLength="1" d="M111 204c1-11 20-16 26 0M117 221l-11 9-5 37 15 2 2 48m13 0 2-48 12-2-5-37-10-9"/>
+    <path pathLength="1" d="M112 204q-2 10 5 15 8 6 15-1 6-5 4-14M113 206q4-3 9 0v5q-5 3-8-1ZM126 206q5-3 9 0l-1 4q-3 4-8 1ZM122 207h4m-7 9q5 3 10-1"/>
+    <path pathLength="1" d="M111 204q-3-7 3-9 0-5 6-3 5-5 9 0 7-1 8 6l-1 6M117 221q-6 3-11 9l-5 37q7 2 15 2l2 48m13 0 2-48q6 0 12-2l-5-37q-4-5-10-9"/>
     <path pathLength="1" d="M117 221l7 10 6-10m-7 12v4m-5 80-5 4h13m5-4 5 4h-10"/>
     <path pathLength="1" d="M108 232l-11 19-9-11m50 27 15 8"/>
 
-    <circle pathLength="1" cx="181" cy="208" r="13"/>
-    <path pathLength="1" d="M168 205c1-13 22-16 27 0m-1 0c6 4 9 10 8 16"/>
+    <path pathLength="1" d="M169 205q-2 10 5 15 8 5 15-1 7-6 5-15M170 207q4-3 9 0v5q-5 3-8-1ZM183 207q5-3 9 0l-1 4q-3 4-8 1ZM179 208h4m-7 9q5 3 10-1"/>
+    <path pathLength="1" d="M168 205c1-13 22-16 27 0m-22-5q8 4 16-2m5 7c6 4 9 10 8 16m-32-15q-6 8-4 16"/>
     <path pathLength="1" d="M174 221l-10 10-5 31c-3 20-10 40-20 56 24 6 62 6 84 0-12-19-18-39-21-56l-5-31-10-10"/>
     <path pathLength="1" d="M174 222l7 9 6-9m-23 12-8 30-7 10m48-40 12 23 8-8"/>
     <path pathLength="1" d="M156 275l-4 2-4-3m32-33c-1 28-4 54-12 77m21-77c2 30 7 55 15 77"/>
