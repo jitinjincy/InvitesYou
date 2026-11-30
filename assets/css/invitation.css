@@ -137,7 +137,11 @@ body {
 
 .hairline-divider {
   height: 1px;
-  background-color: var(--line-subtle);
+  background: linear-gradient(to right,
+    var(--line-subtle) calc(50% - 1rem),
+    transparent calc(50% - 1rem),
+    transparent calc(50% + 1rem),
+    var(--line-subtle) calc(50% + 1rem));
   width: 100%;
   max-width: 400px;
   margin: var(--space-section) auto;
@@ -150,7 +154,6 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: var(--bg-cream);
   padding: 0 0.8rem;
   font-size: 0.55rem;
   color: var(--accent-gold);
