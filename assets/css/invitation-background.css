@@ -44,6 +44,20 @@ body::before {
   height: 100%;
 }
 
+@media (min-width: 1100px) {
+  body::before,
+  .portrait-background {
+    -webkit-mask-image:
+      linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+      linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+      linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+    mask-composite: intersect;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .has-ink-portrait .portrait-background object {
     transform-origin: 50% 55%;
