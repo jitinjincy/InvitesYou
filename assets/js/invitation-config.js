@@ -84,7 +84,7 @@ const ENGAGEMENT_CONFIG = {
     addressDisplay: "Open the map for exact location",
     mapSketchSrc: "assets/svg/engagement-locator.svg",
     mapSketchAlt: "Illustrated area locator for the engagement venue in Anakkara, showing Puttady, Chellarcovil and the direction towards Kumily. Not to scale.",
-    directionsUrl: "https://maps.app.goo.gl/UmCtaCRTNqYiM3xaA?g_st=aw"
+    directionsUrl: "https://maps.google.com/maps?q=9.6662233,77.1609893"
   },
   calendar: {
     title: "Engagement: Jitin & Jincy",
