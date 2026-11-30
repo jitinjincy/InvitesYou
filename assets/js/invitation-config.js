@@ -3,7 +3,9 @@ const INVITATION_DEFAULTS = {
   monogram: "JJ",
   eyebrow: "Together with our families",
   groom: "Jitin Jacob Gigi",
+  groomParents: "son of Gigi Jacob Puthettu & Mariamma Thomas Kulathumkal",
   bride: "Jincy Mathew",
+  brideParents: "daughter of Mathukkutty Muttathukunnel & Jancy",
   valediction: "We eagerly await celebrating this day in your gracious company."
 };
 
