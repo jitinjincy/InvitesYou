@@ -15,400 +15,25 @@
   <meta name="twitter:image" content="assets/images/invitation-preview.jpg">
   <meta name="twitter:image:alt" content="Pencil sketch of Jitin and Jincy seated together on the right of a cream background.">
   <title id="docTitle">Wedding Invitation</title>
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Spectral:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="assets/css/invitation.css" rel="stylesheet">
   <link href="assets/css/invitation-footer.css" rel="stylesheet">
   <link href="assets/css/invitation-background.css" rel="stylesheet">
   <script src="assets/js/invitation-background.js"></script>
-  
-  <style>
-    :root {
-      --bg-cream: #EFEAE0;
-      --surface-alt: rgba(230, 224, 212, 0.5);
-      --ink-charcoal: #1A1918;
-      --ink-soft: #48443E;
-      --ink-muted: #625B51;
-      --line-subtle: #837662;
-      --accent-gold: #73572E;
-      --font-display: 'Cormorant Garamond', Georgia, serif;
-      --font-body: 'Spectral', Georgia, serif;
-      --transition: all 0.25s ease;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg-cream);
-      color: var(--ink-charcoal);
-      font-family: var(--font-body);
-      line-height: 1.6;
-      min-height: 100vh;
-      -webkit-font-smoothing: antialiased;
-      /* Subtle radial gradients to add depth without borders */
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(255,255,255,0.3) 0%, transparent 70%),
-        radial-gradient(circle at 50% 100%, rgba(206, 198, 184, 0.4) 0%, transparent 60%);
-    }
-
-    /* Full Screen Wrapper - Airy and open */
-    .invitation-wrapper {
-      width: 100%;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 6rem 1.5rem;
-      text-align: center;
-    }
-
-    .monogram-badge {
-      width: 64px;
-      height: 64px;
-      border: 1px solid var(--line-subtle);
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 2.5rem;
-      background-color: transparent;
-    }
-
-    .monogram-badge svg {
-      display: block;
-      width: 48px;
-      height: 36px;
-      fill: var(--accent-gold);
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      .monogram-stroke {
-        stroke-dasharray: 1;
-        stroke-dashoffset: 1;
-      }
-      .is-drawing .monogram-stroke {
-        animation: write-monogram 0.65s linear both;
-      }
-      .is-drawing .monogram-stroke-swash {
-        animation-delay: 0.65s;
-      }
-      @keyframes write-monogram {
-        to { stroke-dashoffset: 0; }
-      }
-    }
-
-    .eyebrow {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.28em;
-      color: var(--ink-muted);
-      margin-bottom: 1.5rem;
-    }
-
-    .couple-names {
-      font-family: var(--font-display);
-      font-size: 3.5rem;
-      line-height: 1.15;
-      font-weight: 400;
-      color: var(--ink-charcoal);
-      margin-bottom: 1.5rem;
-    }
-
-    .couple-names .ampersand {
-      display: block;
-      font-style: italic;
-      font-size: 2.5rem;
-      color: var(--accent-gold);
-      margin: 0.2rem 0;
-      font-weight: 300;
-    }
-
-    .invitation-note {
-      font-size: 1.1rem;
-      color: var(--ink-soft);
-      font-style: italic;
-      max-width: 480px;
-      margin: 0 auto 3rem;
-      line-height: 1.7;
-    }
-
-    .sketch-options {
-      max-width: 240px;
-      margin: 0 auto 3rem;
-    }
-
-    .sketch-options img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .hairline-divider {
-      height: 1px;
-      background-color: var(--line-subtle);
-      width: 100%;
-      max-width: 400px;
-      margin: 3.5rem auto;
-      position: relative;
-    }
-
-    .hairline-divider::after {
-      content: '◆';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      background: var(--bg-cream);
-      padding: 0 0.8rem;
-      font-size: 0.55rem;
-      color: var(--accent-gold);
-    }
-
-    /* Date & Countdown Box */
-    .interactive-date-card {
-      background: var(--surface-alt);
-      border: 1px solid var(--line-subtle);
-      padding: 1.75rem;
-      cursor: pointer;
-      margin: 0 auto;
-      max-width: 500px;
-      transition: var(--transition);
-      user-select: none;
-    }
-
-    .interactive-date-card:hover {
-      border-color: var(--accent-gold);
-      background: rgba(246, 243, 237, 0.9);
-    }
-
-    .date-main {
-      font-family: var(--font-display);
-      font-size: 1.6rem;
-      font-weight: 500;
-      color: var(--ink-charcoal);
-      letter-spacing: 0.05em;
-    }
-
-    .time-sub {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      margin-top: 0.4rem;
-    }
-
-    .countdown-grid {
-      display: flex;
-      justify-content: center;
-      gap: 1.5rem;
-    }
-
-    .countdown-cell {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 55px;
-    }
-
-    .countdown-num {
-      font-family: var(--font-display);
-      font-size: 2rem;
-      font-weight: 500;
-      line-height: 1;
-      color: var(--ink-charcoal);
-    }
-
-    .countdown-lbl {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: var(--ink-muted);
-      margin-top: 0.4rem;
-    }
-
-    .toggle-cue {
-      display: inline-block;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--accent-gold);
-      margin-top: 1rem;
-    }
-
-    /* Calendar buttons */
-    .calendar-actions {
-      display: flex;
-      justify-content: center;
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-
-    .btn-cal {
-      background: transparent;
-      border: 1px solid var(--line-subtle);
-      padding: 0.6rem 1.2rem;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--ink-soft);
-      font-family: var(--font-body);
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      transition: var(--transition);
-    }
-
-    .btn-cal:hover {
-      border-color: var(--ink-charcoal);
-      color: var(--ink-charcoal);
-      background-color: #FFF;
-    }
-
-    /* Itinerary */
-    .section-title {
-      font-family: var(--font-display);
-      font-size: 1.6rem;
-      color: var(--ink-charcoal);
-      font-weight: 400;
-      letter-spacing: 0.05em;
-      margin-bottom: 2.5rem;
-    }
-
-    .itinerary-list {
-      list-style: none;
-      max-width: 480px;
-      margin: 0 auto;
-      text-align: left;
-    }
-
-    .itinerary-item {
-      display: flex;
-      padding: 1.25rem 0;
-      border-bottom: 1px dashed var(--line-subtle);
-      align-items: baseline;
-    }
-
-    .itinerary-item:last-child {
-      border-bottom: none;
-    }
-
-    .itinerary-time {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 500;
-      color: var(--accent-gold);
-      min-width: 110px;
-      flex-shrink: 0;
-    }
-
-    .itinerary-name {
-      font-size: 1.05rem;
-      color: var(--ink-charcoal);
-      font-weight: 500;
-      margin-bottom: 0.25rem;
-    }
-
-    .itinerary-sub {
-      font-size: 0.9rem;
-      color: var(--ink-muted);
-      font-style: italic;
-    }
-
-    /* Venue */
-    .venue-name {
-      font-family: var(--font-display);
-      font-size: 1.6rem;
-      font-weight: 500;
-      color: var(--ink-charcoal);
-      margin-bottom: 0.5rem;
-    }
-
-    .venue-address {
-      white-space: pre-line;
-      font-size: 1rem;
-      color: var(--ink-soft);
-      line-height: 1.6;
-      margin-bottom: 2rem;
-    }
-
-    .map-frame-wrapper {
-      border: none;
-      overflow: hidden;
-      margin-bottom: 2rem;
-      height: 280px;
-      background: transparent;
-      mix-blend-mode: multiply;
-      pointer-events: none;
-      -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
-      mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
-    }
-
-    .map-frame-wrapper iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      filter: grayscale(100%) contrast(150%) brightness(110%);
-    }
-
-    .btn-directions {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.7rem 1.6rem;
-      border: 1px solid var(--ink-charcoal);
-      background-color: var(--ink-charcoal);
-      color: #FCFAF6;
-      text-decoration: none;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      transition: var(--transition);
-    }
-
-    .btn-directions:hover {
-      background-color: var(--accent-gold);
-      border-color: var(--accent-gold);
-    }
-
-    .valediction {
-      margin-top: 5rem;
-      font-family: var(--font-display);
-      font-size: 1.2rem;
-      font-style: italic;
-      color: var(--ink-soft);
-    }
-
-    .hidden {
-      display: none !important;
-    }
-
-    @media (max-width: 640px) {
-      .invitation-wrapper {
-        padding: 4rem 1.25rem;
-      }
-      .couple-names {
-        font-size: 2.5rem;
-      }
-      .itinerary-item {
-        flex-direction: column;
-        gap: 0.35rem;
-      }
-      .itinerary-time {
-        min-width: auto;
-      }
-    }
-  </style>
-</head>
-<body>
+  <script src="assets/js/invitation-config.js" defer></script>
+  <script src="assets/js/invitation-calendar.js" defer></script>
+  <script src="assets/js/invitation.js" defer></script>
   <script src="assets/js/wedding-sketch.js" defer></script>
+  <noscript><link href="assets/css/invitation-noscript.css" rel="stylesheet"></noscript>
+
+</head>
+<body data-invitation="wedding">
 
   <main class="invitation-wrapper">
-    
+
     <!-- Monogram -->
     <div class="monogram-badge">
       <span id="uiMonogram" lang="en" role="img" aria-label="JJ">
@@ -429,7 +54,7 @@
 
     <!-- Eyebrow & Names -->
     <p class="eyebrow" id="uiEyebrow"></p>
-    
+
     <h1 class="couple-names">
       <span id="uiGroom"></span>
       <span class="ampersand">&amp;</span>
@@ -441,17 +66,13 @@
     <div class="sketch-options" aria-hidden="true">
       <img data-src="assets/svg/wedding-sketch.svg" width="320" height="340" alt="">
       <noscript>
-        <style>
-          .sketch-options img[data-src] { display: none; }
-          .monogram-stroke { stroke-dashoffset: 0; }
-        </style>
         <img src="assets/svg/wedding-sketch.svg" width="320" height="340" alt="">
       </noscript>
     </div>
 
     <!-- Interactive Date / Countdown Box -->
     <div class="interactive-date-card" id="dateToggleCard" role="button" tabindex="0">
-      
+
       <!-- Date View (Default) -->
       <div id="dateView">
         <div class="date-main" id="uiDateMain"></div>
@@ -511,9 +132,9 @@
       <p class="venue-address" id="uiVenueAddress"></p>
 
       <div class="map-frame-wrapper">
-        <iframe 
+        <iframe
           id="uiMapFrame"
-          src="" 
+          src=""
           title="Venue Map"
           loading="lazy">
         </iframe>
@@ -537,124 +158,5 @@
     <img class="footer-couple" src="assets/svg/couple-sketch.svg" width="860" height="1550" alt="">
   </div>
 
-  <!-- Configuration and Scripts -->
-  <script src="assets/js/invitation-config.js"></script>
-  <script src="assets/js/invitation-calendar.js"></script>
-  <script>
-    function renderPage(cfg) {
-      document.getElementById('docTitle').textContent = cfg.pageTitle;
-      document.getElementById('uiMonogram').setAttribute('aria-label', cfg.monogram);
-      document.getElementById('uiEyebrow').textContent = cfg.eyebrow;
-      document.getElementById('uiGroom').textContent = cfg.groom;
-      document.getElementById('uiBride').textContent = cfg.bride;
-      document.getElementById('uiNote').textContent = cfg.invitationNote;
-      document.getElementById('uiDateMain').textContent = cfg.dateMain;
-      document.getElementById('uiTimeSub').textContent = cfg.timeSub;
-      document.getElementById('uiVenueName').textContent = cfg.venue.name;
-      document.getElementById('uiVenueAddress').textContent = cfg.venue.address;
-      document.getElementById('uiMapFrame').src = cfg.venue.mapEmbedSrc;
-      document.getElementById('uiDirectionsLink').href = cfg.venue.directionsUrl;
-      document.getElementById('uiValediction').textContent = cfg.valediction;
-
-      const listEl = document.getElementById('uiItinerary');
-      listEl.innerHTML = '';
-      cfg.itinerary.forEach(function(item) {
-        const li = document.createElement('li');
-        li.className = 'itinerary-item';
-        
-        const timeDiv = document.createElement('div');
-        timeDiv.className = 'itinerary-time';
-        timeDiv.textContent = item.time;
-
-        const detailsDiv = document.createElement('div');
-        detailsDiv.className = 'itinerary-details';
-
-        const nameDiv = document.createElement('div');
-        nameDiv.className = 'itinerary-name';
-        nameDiv.textContent = item.title;
-
-        const subDiv = document.createElement('div');
-        subDiv.className = 'itinerary-sub';
-        subDiv.textContent = item.description;
-
-        detailsDiv.appendChild(nameDiv);
-        detailsDiv.appendChild(subDiv);
-        li.appendChild(timeDiv);
-        li.appendChild(detailsDiv);
-        listEl.appendChild(li);
-      });
-
-      document.getElementById('googleCalBtn').href = getGoogleCalendarUrl(getCalendarEvent(cfg));
-    }
-
-    renderPage(WEDDING_CONFIG);
-
-    const t = WEDDING_CONFIG.targetDateUtc;
-    const targetTimestamp = Date.UTC(t.year, t.monthIndex, t.day, t.hourUtc, t.minuteUtc, t.secondUtc);
-    
-    let isCountdown = false;
-    let timerInterval = null;
-
-    const dateCard = document.getElementById('dateToggleCard');
-    const dateView = document.getElementById('dateView');
-    const countdownView = document.getElementById('countdownView');
-
-    function updateCountdown() {
-      const now = new Date().getTime();
-      const diff = targetTimestamp - now;
-
-      if (diff <= 0) {
-        document.getElementById('cdDays').textContent = '00';
-        document.getElementById('cdHours').textContent = '00';
-        document.getElementById('cdMinutes').textContent = '00';
-        document.getElementById('cdSeconds').textContent = '00';
-        return;
-      }
-
-      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const s = Math.floor((diff % (1000 * 60)) / 1000);
-
-      document.getElementById('cdDays').textContent = d < 10 ? '0' + d : d;
-      document.getElementById('cdHours').textContent = h < 10 ? '0' + h : h;
-      document.getElementById('cdMinutes').textContent = m < 10 ? '0' + m : m;
-      document.getElementById('cdSeconds').textContent = s < 10 ? '0' + s : s;
-    }
-
-    function toggleView() {
-      isCountdown = !isCountdown;
-      if (isCountdown) {
-        dateView.classList.add('hidden');
-        countdownView.classList.remove('hidden');
-        updateCountdown();
-        timerInterval = setInterval(updateCountdown, 1000);
-      } else {
-        countdownView.classList.add('hidden');
-        dateView.classList.remove('hidden');
-        if (timerInterval) clearInterval(timerInterval);
-      }
-    }
-
-    dateCard.addEventListener('click', toggleView);
-    dateCard.addEventListener('keydown', function(e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        toggleView();
-      }
-    });
-
-    document.getElementById('icsDownloadBtn').addEventListener('click', function() {
-      const ics = createCalendarIcs(getCalendarEvent(WEDDING_CONFIG));
-
-      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8;' });
-      const link = document.createElement('a');
-      link.href = window.URL.createObjectURL(blob);
-      link.setAttribute('download', 'wedding-invitation.ics');
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-    });
-  </script>
 </body>
 </html>

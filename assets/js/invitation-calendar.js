@@ -1,12 +1,15 @@
-function getCalendarEvent(cfg) {
+function getInvitationTimestamp(cfg) {
   const t = cfg.targetDateUtc;
-  const start = Date.UTC(t.year, t.monthIndex, t.day, t.hourUtc, t.minuteUtc, t.secondUtc);
+  return Date.UTC(t.year, t.monthIndex, t.day, t.hourUtc, t.minuteUtc, t.secondUtc);
+}
+
+function getCalendarEvent(cfg) {
   return {
     title: cfg.calendar.title,
     description: cfg.calendar.description + '\n\nMap: ' + cfg.venue.directionsUrl,
     location: [cfg.venue.name, cfg.venue.address].filter(Boolean).join(', ').replace(/\n/g, ', '),
     url: cfg.venue.directionsUrl,
-    start: new Date(start).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''),
+    start: new Date(getInvitationTimestamp(cfg)).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''),
     end: cfg.calendar.utcEndStr
   };
 }

@@ -1,0 +1,104 @@
+(function() {
+  const configs = { wedding: WEDDING_CONFIG, engagement: ENGAGEMENT_CONFIG };
+  const invitation = document.body.dataset.invitation;
+  if (!Object.prototype.hasOwnProperty.call(configs, invitation)) {
+    throw new Error('Unknown invitation: ' + invitation);
+  }
+
+  const config = configs[invitation];
+  const calendarEvent = getCalendarEvent(config);
+  const targetTimestamp = getInvitationTimestamp(config);
+  const byId = id => document.getElementById(id);
+
+  const text = {
+    docTitle: config.pageTitle,
+    uiEyebrow: config.eyebrow,
+    uiGroom: config.groom,
+    uiBride: config.bride,
+    uiNote: config.invitationNote,
+    uiDateMain: config.dateMain,
+    uiTimeSub: config.timeSub,
+    uiVenueName: config.venue.name,
+    uiVenueAddress: config.venue.addressDisplay || config.venue.address,
+    uiValediction: config.valediction
+  };
+  Object.entries(text).forEach(([id, value]) => {
+    byId(id).textContent = value;
+  });
+  byId('uiMonogram').setAttribute('aria-label', config.monogram);
+  byId('uiMapFrame').src = config.venue.mapEmbedSrc;
+  byId('uiDirectionsLink').href = config.venue.directionsUrl;
+  byId('googleCalBtn').href = getGoogleCalendarUrl(calendarEvent);
+
+  function createElement(tag, className, textContent) {
+    const element = document.createElement(tag);
+    element.className = className;
+    if (textContent !== undefined) element.textContent = textContent;
+    return element;
+  }
+
+  byId('uiItinerary').replaceChildren(...config.itinerary.map(item => {
+    const row = createElement('li', 'itinerary-item');
+    const details = createElement('div', 'itinerary-details');
+    details.append(
+      createElement('div', 'itinerary-name', item.title),
+      createElement('div', 'itinerary-sub', item.description)
+    );
+    row.append(createElement('div', 'itinerary-time', item.time), details);
+    return row;
+  }));
+
+  const dateCard = byId('dateToggleCard');
+  const dateView = byId('dateView');
+  const countdownView = byId('countdownView');
+  const countdownFields = ['cdDays', 'cdHours', 'cdMinutes', 'cdSeconds'].map(byId);
+  let isCountdown = false;
+  let countdownTimer;
+
+  function updateCountdown() {
+    const seconds = Math.max(0, Math.floor((targetTimestamp - Date.now()) / 1000));
+    const values = [
+      Math.floor(seconds / 86400),
+      Math.floor(seconds / 3600) % 24,
+      Math.floor(seconds / 60) % 60,
+      seconds % 60
+    ];
+    values.forEach((value, index) => {
+      countdownFields[index].textContent = String(value).padStart(2, '0');
+    });
+  }
+
+  function toggleCountdown() {
+    isCountdown = !isCountdown;
+    dateView.classList.toggle('hidden', isCountdown);
+    countdownView.classList.toggle('hidden', !isCountdown);
+    if (isCountdown) {
+      updateCountdown();
+      countdownTimer = setInterval(updateCountdown, 1000);
+    } else {
+      clearInterval(countdownTimer);
+    }
+  }
+
+  dateCard.addEventListener('click', toggleCountdown);
+  dateCard.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      toggleCountdown();
+    }
+  });
+
+  byId('icsDownloadBtn').addEventListener('click', () => {
+    const blob = new Blob([createCalendarIcs(calendarEvent)], {
+      type: 'text/calendar;charset=utf-8;'
+    });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = invitation + '-invitation.ics';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  });
+})();

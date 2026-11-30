@@ -1,0 +1,7 @@
+.sketch-options img[data-src] {
+  display: none;
+}
+
+.monogram-stroke {
+  stroke-dashoffset: 0;
+}

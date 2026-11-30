@@ -1,0 +1,390 @@
+:root {
+  --bg-cream: #EFEAE0;
+  --surface-alt: rgba(230, 224, 212, 0.5);
+  --ink-charcoal: #1A1918;
+  --ink-soft: #48443E;
+  --ink-muted: #625B51;
+  --line-subtle: #837662;
+  --accent-gold: #73572E;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Spectral', Georgia, serif;
+  --transition: all 0.25s ease;
+  --space-detail: 0.5rem;
+  --space-content: 1.5rem;
+  --space-section: 3rem;
+  --space-page: 6rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-charcoal);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255,255,255,0.3) 0%, transparent 70%),
+    radial-gradient(circle at 50% 100%, rgba(206, 198, 184, 0.4) 0%, transparent 60%);
+}
+
+.invitation-wrapper {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-page) 1.5rem var(--space-section);
+  text-align: center;
+}
+
+.monogram-badge {
+  width: 64px;
+  height: 64px;
+  border: 1px solid var(--line-subtle);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-content);
+  background-color: transparent;
+}
+
+.monogram-badge svg {
+  display: block;
+  width: 48px;
+  height: 36px;
+  fill: var(--accent-gold);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .monogram-stroke {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+  .is-drawing .monogram-stroke {
+    animation: write-monogram 0.65s linear both;
+  }
+  .is-drawing .monogram-stroke-swash {
+    animation-delay: 0.65s;
+  }
+  @keyframes write-monogram {
+    to { stroke-dashoffset: 0; }
+  }
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-content);
+}
+
+.couple-names {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1.15;
+  font-weight: 400;
+  color: var(--ink-charcoal);
+  margin-bottom: var(--space-content);
+}
+
+.couple-names .ampersand {
+  display: block;
+  font-style: italic;
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  margin: 0.2rem 0;
+  font-weight: 300;
+}
+
+.invitation-note {
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  font-style: italic;
+  max-width: 480px;
+  margin: 0 auto var(--space-section);
+  line-height: 1.7;
+}
+
+.sketch-options {
+  max-width: 240px;
+  margin: 0 auto var(--space-section);
+}
+
+.sketch-options img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hairline-divider {
+  height: 1px;
+  background-color: var(--line-subtle);
+  width: 100%;
+  max-width: 400px;
+  margin: var(--space-section) auto;
+  position: relative;
+}
+
+.hairline-divider::after {
+  content: '◆';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--bg-cream);
+  padding: 0 0.8rem;
+  font-size: 0.55rem;
+  color: var(--accent-gold);
+}
+
+/* Date & Countdown Box */
+.interactive-date-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--line-subtle);
+  padding: var(--space-content);
+  cursor: pointer;
+  margin: 0 auto;
+  max-width: 500px;
+  transition: var(--transition);
+  user-select: none;
+}
+
+.interactive-date-card:hover {
+  border-color: var(--accent-gold);
+  background: rgba(246, 243, 237, 0.9);
+}
+
+.date-main {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--ink-charcoal);
+  letter-spacing: 0.05em;
+}
+
+.time-sub {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-top: var(--space-detail);
+}
+
+.countdown-grid {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.countdown-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 55px;
+}
+
+.countdown-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--ink-charcoal);
+}
+
+.countdown-lbl {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--ink-muted);
+  margin-top: var(--space-detail);
+}
+
+.toggle-cue {
+  display: inline-block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent-gold);
+  margin-top: 1rem;
+}
+
+/* Calendar buttons */
+.calendar-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: var(--space-content);
+}
+
+.btn-cal {
+  background: transparent;
+  border: 1px solid var(--line-subtle);
+  padding: 0.6rem 1.2rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--ink-soft);
+  font-family: var(--font-body);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: var(--transition);
+}
+
+.btn-cal:hover {
+  border-color: var(--ink-charcoal);
+  color: var(--ink-charcoal);
+  background-color: #FFF;
+}
+
+/* Itinerary */
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--ink-charcoal);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-content);
+}
+
+.itinerary-list {
+  list-style: none;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.itinerary-item {
+  display: flex;
+  padding: 1.25rem 0;
+  border-bottom: 1px dashed var(--line-subtle);
+  align-items: baseline;
+}
+
+.itinerary-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.itinerary-item:first-child {
+  padding-top: 0;
+}
+
+.itinerary-time {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--accent-gold);
+  min-width: 110px;
+  flex-shrink: 0;
+}
+
+.itinerary-name {
+  font-size: 1.05rem;
+  color: var(--ink-charcoal);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.itinerary-sub {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+/* Venue */
+.venue-name {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--ink-charcoal);
+  margin-bottom: var(--space-detail);
+}
+
+.venue-address {
+  white-space: pre-line;
+  font-size: 1rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin-bottom: var(--space-content);
+}
+
+.map-frame-wrapper {
+  border: none;
+  overflow: hidden;
+  margin-bottom: var(--space-content);
+  height: 280px;
+  background: transparent;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
+  mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
+}
+
+.map-frame-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(100%) contrast(150%) brightness(110%);
+}
+
+.btn-directions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.6rem;
+  border: 1px solid var(--ink-charcoal);
+  background-color: var(--ink-charcoal);
+  color: #FCFAF6;
+  text-decoration: none;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  transition: var(--transition);
+}
+
+.btn-directions:hover {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+}
+
+.valediction {
+  margin-top: var(--space-section);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --space-content: 1.25rem;
+    --space-section: 2.5rem;
+    --space-page: 4rem;
+  }
+  .invitation-wrapper {
+    padding-inline: 1.25rem;
+  }
+  .couple-names {
+    font-size: 2.5rem;
+  }
+  .itinerary-item {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .itinerary-time {
+    min-width: auto;
+  }
+}

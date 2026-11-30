@@ -1,9 +1,14 @@
-const WEDDING_CONFIG = {
+const INVITATION_DEFAULTS = {
   pageTitle: "Jitin & Jincy invites you",
   monogram: "JJ",
   eyebrow: "Together with our families",
   groom: "Jitin Jacob Gigi",
   bride: "Jincy Mathew",
+  valediction: "We eagerly await celebrating this day in your gracious company."
+};
+
+const WEDDING_CONFIG = {
+  ...INVITATION_DEFAULTS,
   invitationNote: "invite you to celebrate the holy sacrament of our marriage and be part of our journey together.",
   dateMain: "Saturday, January 16, 2027",
   timeSub: "10:30 AM IST",
@@ -38,7 +43,6 @@ const WEDDING_CONFIG = {
     mapEmbedSrc: "https://maps.google.com/maps?q=Sacred+Heart+Church+Karimpanakulam+Manimala+Kerala&t=&z=14&ie=UTF8&iwloc=&output=embed",
     directionsUrl: "https://www.google.com/maps/search/?api=1&query=Sacred+Heart+Church+Karimpanakulam+Manimala"
   },
-  valediction: "We eagerly await celebrating this day in your gracious company.",
   calendar: {
     title: "Wedding: Jitin & Jincy",
     description: "Holy Mass at 10:30 AM followed by feast and family gathering.",
@@ -47,11 +51,7 @@ const WEDDING_CONFIG = {
 };
 
 const ENGAGEMENT_CONFIG = {
-  pageTitle: "Jitin & Jincy invites you",
-  monogram: "JJ",
-  eyebrow: "Together with our families",
-  groom: "Jitin Jacob Gigi",
-  bride: "Jincy Mathew",
+  ...INVITATION_DEFAULTS,
   invitationNote: "invite you to celebrate our engagement and be part of the beginning of our journey together.",
   dateMain: "Monday, January 4, 2027",
   timeSub: "11:30 AM IST",
@@ -78,10 +78,10 @@ const ENGAGEMENT_CONFIG = {
   venue: {
     name: "Engagement Venue",
     address: "",
+    addressDisplay: "Open the map for exact location",
     mapEmbedSrc: "https://maps.google.com/maps?q=9.666223,77.160989&t=&z=15&ie=UTF8&iwloc=&output=embed",
     directionsUrl: "https://maps.app.goo.gl/UmCtaCRTNqYiM3xaA?g_st=aw"
   },
-  valediction: "We eagerly await celebrating this day in your gracious company.",
   calendar: {
     title: "Engagement: Jitin & Jincy",
     description: "Engagement ceremony at 11:30 AM followed by lunch and fellowship.",
