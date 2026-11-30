@@ -44,7 +44,7 @@ const WEDDING_CONFIG = {
     address: "Karimpanakulam, Manimala\nKottayam District, Kerala 686544",
     mapSketchSrc: "assets/svg/wedding-locator.svg",
     mapSketchAlt: "Illustrated area locator for Sacred Heart Church, Karimpanakulam, showing Manimala, Ponthanpuzha and the direction towards Ranni / Erumeli. Not to scale.",
-    directionsUrl: "https://www.google.com/maps/search/?api=1&query=Sacred+Heart+Church+Karimpanakulam+Manimala"
+    directionsUrl: "https://maps.google.com/maps?cid=397362729158023501"
   },
   calendar: {
     title: "Wedding: Jitin & Jincy",
