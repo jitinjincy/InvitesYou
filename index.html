@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    html, body { margin: 0; height: 100%; }
+  </style>
+</head>
+<body>
+  <script>
+    const destinations = {
+      '8943432729': 'to_our_wedding.html',
+      '8943432927': 'to_our_engagement.html',
+    };
+    const maxLength = 10;
+    let entered = '';
+
+    function onTileClick(number) {
+      entered = (entered + number).slice(-maxLength);
+      const destination = destinations[entered];
+      if (destination) {
+        window.location.href = destination;
+      }
+    }
+
+    function onPointer(event) {
+      const column = Math.min(2, Math.floor((event.clientX / window.innerWidth) * 3));
+      const row = Math.min(2, Math.floor((event.clientY / window.innerHeight) * 3));
+      onTileClick(row * 3 + column + 1);
+    }
+
+    document.addEventListener('click', onPointer);
+  </script>
+</body>
+</html>
