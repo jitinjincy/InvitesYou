@@ -11,8 +11,8 @@
 <body>
   <script>
     const destinations = {
-      '8943432729': 'to_our_wedding.html',
-      '8943432927': 'to_our_engagement.html',
+      '8943432729': 'ToOurWedding',
+      '8943432927': 'ToOurEngagement',
     };
     const maxLength = 10;
     let entered = '';
@@ -21,7 +21,8 @@
       entered = (entered + number).slice(-maxLength);
       const destination = destinations[entered];
       if (destination) {
-        window.location.href = destination;
+        // GitHub Pages serves extensionless URLs; local servers don't.
+        window.location.href = location.hostname.endsWith('github.io') ? destination : destination + '.html';
       }
     }
 
