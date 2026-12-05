@@ -3,9 +3,11 @@ const INVITATION_DEFAULTS = {
   monogram: "JJ",
   eyebrow: "Together with our families",
   groom: "Jitin Jacob Gigi",
-  groomParents: "son of Gigi Jacob Puthettu & Mariamma Thomas Kulathumkal",
+  groomParents: "son of Gigi Jacob & Jessy Gigi",
+  groomHouse: "Puthettu House, Karikkattoor, Manimala",
   bride: "Jincy Mathew",
-  brideParents: "daughter of Mathukkutty Muttathukunnel & Jancy"
+  brideParents: "daughter of Mathukutty Mathew & Jancy Mathukutty",
+  brideHouse: "Muttathukunnel House, Anakkara, Idukki"
 };
 
 const WEDDING_CONFIG = {
