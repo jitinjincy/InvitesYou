@@ -2,6 +2,10 @@
   display: none;
 }
 
+.calendar-picker {
+  display: none;
+}
+
 .monogram-stroke {
   stroke-dashoffset: 0;
 }

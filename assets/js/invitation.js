@@ -91,6 +91,35 @@
     }
   });
 
+  const calendarToggle = byId('calendarToggle');
+  const calendarOptions = byId('calendarOptions');
+
+  function setCalendarOptionsOpen(isOpen) {
+    if (calendarOptions.hidden === !isOpen) return;
+    const hadFocus = calendarOptions.contains(document.activeElement);
+    calendarOptions.hidden = !isOpen;
+    calendarToggle.hidden = isOpen;
+    calendarToggle.setAttribute('aria-expanded', String(isOpen));
+    if (isOpen) {
+      calendarOptions.querySelector('.btn-cal').focus();
+    } else if (hadFocus) {
+      calendarToggle.focus();
+    }
+  }
+
+  calendarToggle.addEventListener('click', () => {
+    setCalendarOptionsOpen(true);
+  });
+  calendarOptions.addEventListener('click', event => {
+    if (event.target.closest('.btn-cal')) setCalendarOptionsOpen(false);
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!event.target.closest('.calendar-picker')) setCalendarOptionsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') setCalendarOptionsOpen(false);
+  });
+
   byId('icsDownloadBtn').addEventListener('click', () => {
     const blob = new Blob([createCalendarIcs(calendarEvent)], {
       type: 'text/calendar;charset=utf-8;'
