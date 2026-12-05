@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.7 0 560 400" role="img" aria-labelledby="title description">
-  <title id="title">Anakkara engagement venue area locator</title>
-  <desc id="description">A north-up schematic, not to scale, marking the configured venue at 9.666223 north, 77.160989 east in Anakkara. Puttady lies to the north, Chellarcovil to the east, and Kumily farther south.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25.75 0 560 400" role="img" aria-labelledby="title description">
+  <title id="title">St. Thomas Church, Anakkara area locator</title>
+  <desc id="description">A north-up schematic, not to scale, marking St. Thomas Syro-Malabar Church in Anakkara. From Puttady, the Munnar-Kumily highway curves west of the narrower Anakkara Road, rejoining it south of the church before continuing to Kumily. The Chellarcovil road branches east near the church.</desc>
   <style>
     /* Embed the existing typeface: SVG images cannot use the page's fonts. License: ../fonts/Cormorant-Garamond-OFL.txt */
     @font-face {
@@ -14,16 +14,23 @@
     .venue { fill: #73572e; font-size: 27px; }
     .locality { font-size: 22px; }
     .compass { font-size: 18px; }
+    .road-name { font-size: 18px; }
+    .route-direction { font-size: 24px; }
     @media (max-width: 400px) {
       text { font-size: 28px; }
       .venue { font-size: 28px; }
       .locality { font-size: 27px; }
       .compass { font-size: 22px; }
+      .road-name { font-size: 20px; }
     }
   </style>
   <g fill="none" stroke="#73572e" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M168 43q-12 26 1 50t14 43c0 17 20 24 19 46s-18 25-16 44 34 21 41 39-23 27-16 45 30 24 45 43"/>
-    <path d="M176 44q-12 25 0 46t15 46c1 16 20 24 18 46s-17 26-15 43 33 20 41 38-23 31-16 44 30 25 44 42"/>
+    <path d="M168 43q-5 14 0 29C151 88 128 83 113 99S78 114 88 148s20 34 50 46 36 4 44 28c1 19 37 21 45 43s-23 29-16 45 30 24 45 43"/>
+    <path d="M176 44q-5 14 0 32C155 97 136 91 119 105s-31 14-23 40 17 29 45 40 43 8 49 35c3 15 38 21 45 43s-24 32-16 44 30 29 45 42"/>
+    <g stroke-width=".75">
+      <path d="M175 76q12 32 12 60c0 17 20 24 19 46s-11 24-19 39"/>
+      <path d="M179 75q12 33 12 61c1 16 20 24 18 46s-12 27-19 40"/>
+    </g>
     <path d="M209 178q44-17 79-14t56-7c19-10 20-30 41-30s34 16 53 11l50-18"/>
     <path d="M210 186q43-18 78-14t60-9c20-11 20-29 37-28s34 17 55 11l51-19"/>
     <path d="M205 183c-6-9-16-18-16-28a16 16 0 0 1 32 0c0 10-10 19-16 28Z"/>
@@ -31,15 +38,16 @@
     <path d="m194 179-28 25-18 2" stroke-dasharray="3 5"/>
     <path d="M502 92V51m-6 10 6-10 6 10"/>
     <path d="m249 350 14-1-1-14"/>
-    <path d="M174 50q-7 19 0 32m42 157q17 8 21 23m84-92q16-2 25-8" opacity=".3" stroke-width=".75"/>
+    <path d="M130 94q-17 4-25 16m25 78q14 6 25 6m166-24q16-2 25-8" opacity=".3" stroke-width=".75"/>
   </g>
   <g>
-    <text x="213" y="76">Puttady</text>
-    <text x="238" y="127">Anakkara</text>
+    <text class="route-direction" x="145" y="76" text-anchor="end">Puttady/Munnar</text>
+    <text class="road-name" x="213" y="96">Anakkara Rd</text>
+    <text x="238" y="225">Anakkara</text>
     <text x="350" y="106">Chellarcovil</text>
-    <text class="venue" x="37" y="236">Engagement</text>
-    <text class="venue" x="37" y="270">venue</text>
-    <text class="locality" x="289" y="365">Towards Kumily</text>
+    <text class="venue" x="37" y="236">St. Thomas</text>
+    <text class="venue" x="37" y="270">Church</text>
+    <text class="locality" x="289" y="365">Kumily</text>
     <text class="compass" x="502" y="39" text-anchor="middle">N</text>
   </g>
 </svg>

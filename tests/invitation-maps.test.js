@@ -6,7 +6,7 @@ const vm = require('node:vm');
 
 const source = fs.readFileSync(path.join(__dirname, '..', 'assets', 'js', 'invitation-maps.js'), 'utf8');
 const weddingUrl = 'https://maps.google.com/maps?cid=397362729158023501';
-const engagementUrl = 'https://maps.google.com/maps?q=9.6662233,77.1609893';
+const engagementUrl = 'https://maps.google.com/maps?cid=12303846520093016879';
 
 function setup(device) {
   const document = Object.assign(new EventTarget(), { visibilityState: 'visible' });
