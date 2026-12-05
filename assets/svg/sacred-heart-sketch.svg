@@ -1,27 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 32 320 306">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 32 320 230">
   <title>Sacred Heart Church, Karimpanakulam</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       #drawing > * {
         stroke-dasharray: 1;
         stroke-dashoffset: 1;
-        animation: draw 0.12s ease-out both;
+        animation: draw 0.48s ease-out both;
       }
-      #drawing > :nth-child(2) { animation-delay: 0.12s; }
-      #drawing > :nth-child(3) { animation-delay: 0.24s; }
-      #drawing > :nth-child(4) { animation-delay: 0.36s; }
-      #drawing > :nth-child(5) { animation-delay: 0.48s; }
-      #drawing > :nth-child(6) { animation-delay: 0.6s; }
-      #drawing > :nth-child(7) { animation-delay: 0.72s; }
-      #drawing > :nth-child(8) { animation-delay: 0.84s; }
-      #drawing > :nth-child(9) { animation-delay: 0.96s; }
-      #drawing > :nth-child(10) { animation-delay: 1.08s; }
-      #drawing > :nth-child(11) { animation-delay: 1.2s; }
-      #drawing > :nth-child(12) { animation-delay: 1.32s; }
-      #drawing > :nth-child(13) { animation-delay: 1.44s; }
-      #drawing > :nth-child(14) { animation-delay: 1.56s; }
-      #drawing > :nth-child(15) { animation-delay: 1.68s; }
-      #drawing > :nth-child(16) { animation-delay: 1.8s; }
+      #drawing > :nth-child(2) { animation-delay: 0.36s; }
+      #drawing > :nth-child(3) { animation-delay: 0.72s; }
+      #drawing > :nth-child(4) { animation-delay: 1.08s; }
+      #drawing > :nth-child(5) { animation-delay: 1.44s; }
       @keyframes draw {
         to { stroke-dashoffset: 0; }
       }
@@ -77,23 +66,8 @@
       <path pathLength="1" d="M667 582v-32q0-25 22-19v51z"/>
     </g>
     <g transform="matrix(.5 0 0 .5 -127.5 -70)" stroke-width="3">
-      <path pathLength="1" d="M381 602l79 3"/>
-      <path pathLength="1" d="M724 597h24"/>
-      <path pathLength="1" d="M378 612l74 3"/>
-      <path pathLength="1" d="M716 611l34-5"/>
+      <path pathLength="1" d="M381 602q170 7 343-5h24"/>
+      <path pathLength="1" d="M378 612q170 8 338-1l34-5"/>
     </g>
-
-    <path pathLength="1" d="M112 204q-2 10 5 15 8 6 15-1 6-5 4-14M113 206q4-3 9 0v5q-5 3-8-1ZM126 206q5-3 9 0l-1 4q-3 4-8 1ZM122 207h4m-7 9q5 3 10-1"/>
-    <path pathLength="1" d="M111 204q-3-7 3-9 0-5 6-3 5-5 9 0 7-1 8 6l-1 6M117 221q-6 3-11 9l-5 37q7 2 15 2l2 48m13 0 2-48q6 0 12-2l-5-37q-4-5-10-9"/>
-    <path pathLength="1" d="M117 221l7 10 6-10m-7 12v4m-5 80-5 4h13m5-4 5 4h-10"/>
-    <path pathLength="1" d="M108 232l-11 19-9-11m50 27 15 8"/>
-
-    <path pathLength="1" d="M169 205q-2 10 5 15 8 5 15-1 7-6 5-15M170 207q4-3 9 0v5q-5 3-8-1ZM183 207q5-3 9 0l-1 4q-3 4-8 1ZM179 208h4m-7 9q5 3 10-1"/>
-    <path pathLength="1" d="M168 205c1-13 22-16 27 0m-22-5q8 4 16-2m5 7c6 4 9 10 8 16m-32-15q-6 8-4 16"/>
-    <path pathLength="1" d="M174 221l-10 10-5 31c-3 20-10 40-20 56 24 6 62 6 84 0-12-19-18-39-21-56l-5-31-10-10"/>
-    <path pathLength="1" d="M174 222l7 9 6-9m-23 12-8 30-7 10m48-40 12 23 8-8"/>
-    <path pathLength="1" d="M156 275l-4 2-4-3m32-33c-1 28-4 54-12 77m21-77c2 30 7 55 15 77"/>
-    <path pathLength="1" d="M215 244c-5-6 2-10 5-5 3-5 10-1 5 5l-5 5z"/>
-    <path pathLength="1" d="M99 325c39 3 82 3 122 0"/>
   </g>
 </svg>
