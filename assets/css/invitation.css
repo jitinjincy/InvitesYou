@@ -17,6 +17,7 @@
   --fs-label: 0.875rem;
   --tracking-label: 0.18em;
   --tracking-eyebrow: 0.26em;
+  --tracking-house: 0.1em;
   --transition: all 0.25s ease;
   --space-detail: 0.5rem;
   --space-content: 1.5rem;
@@ -89,6 +90,8 @@ body {
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: var(--tracking-eyebrow);
+  /* Offset the trailing tracking so centred caps sit optically centred */
+  padding-left: var(--tracking-eyebrow);
   color: var(--ink-muted);
   margin-bottom: var(--space-content);
 }
@@ -99,13 +102,13 @@ body {
   line-height: 1.15;
   font-weight: 500;
   color: var(--ink-charcoal);
-  margin-bottom: var(--space-content);
+  margin-bottom: var(--space-section);
 }
 
 .parent-names {
   display: block;
   max-width: 480px;
-  margin: var(--space-detail) auto 0;
+  margin: 0.35rem auto 0;
   font-family: var(--font-body);
   font-size: var(--fs-body);
   line-height: 1.5;
@@ -115,11 +118,14 @@ body {
 
 .family-house {
   display: block;
-  margin-top: 0.15rem;
+  margin-top: 0.4rem;
   font-family: var(--font-body);
-  font-size: var(--fs-small);
+  font-size: var(--fs-label);
   font-weight: 400;
-  line-height: 1.5;
+  line-height: 1.6;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-house);
+  padding-left: var(--tracking-house);
   color: var(--ink-muted);
 }
 
@@ -127,8 +133,9 @@ body {
   display: block;
   font-style: italic;
   font-size: var(--fs-ornament);
+  line-height: 1;
   color: var(--accent-gold);
-  margin: var(--space-detail) 0;
+  margin: var(--space-content) 0;
   font-weight: 400;
 }
 
@@ -137,7 +144,7 @@ body {
   color: var(--ink-soft);
   max-width: 480px;
   margin: 0 auto var(--space-section);
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 .sketch-options {
@@ -485,6 +492,7 @@ body {
     --fs-hero: 2.5rem;
     --fs-ornament: 2rem;
     --fs-title: 1.6rem;
+    --tracking-eyebrow: 0.2em;
   }
   .invitation-wrapper {
     padding-inline: 1.25rem;

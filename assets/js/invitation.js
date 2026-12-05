@@ -50,6 +50,16 @@
     byId(id).replaceChildren(createElement('span', 'name-unit', first), ' ', second);
   });
 
+  // Let a house line wrap only after the house name, at its first comma.
+  ['uiGroomHouse', 'uiBrideHouse'].forEach(id => {
+    const [house, ...place] = byId(id).textContent.split(', ');
+    if (!place.length) return;
+    byId(id).replaceChildren(
+      createElement('span', 'name-unit', house + ','), ' ',
+      createElement('span', 'name-unit', place.join(', '))
+    );
+  });
+
   byId('uiItinerary').replaceChildren(...config.itinerary.map(item => {
     const row = createElement('li', 'itinerary-item');
     const details = createElement('div', 'itinerary-details');
