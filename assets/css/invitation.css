@@ -16,8 +16,6 @@
   --fs-small: 0.95rem;
   --fs-label: 0.875rem;
   --tracking-label: 0.18em;
-  --tracking-eyebrow: 0.26em;
-  --tracking-house: 0.1em;
   --transition: all 0.25s ease;
   --space-detail: 0.5rem;
   --space-content: 1.5rem;
@@ -86,13 +84,9 @@ body {
 }
 
 .eyebrow {
-  font-size: var(--fs-label);
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-eyebrow);
-  /* Offset the trailing tracking so centred caps sit optically centred */
-  padding-left: var(--tracking-eyebrow);
-  color: var(--ink-muted);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  color: var(--ink-soft);
   margin-bottom: var(--space-content);
 }
 
@@ -118,14 +112,11 @@ body {
 
 .family-house {
   display: block;
-  margin-top: 0.4rem;
+  margin-top: 0.25rem;
   font-family: var(--font-body);
-  font-size: var(--fs-label);
+  font-size: var(--fs-small);
   font-weight: 400;
-  line-height: 1.6;
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-house);
-  padding-left: var(--tracking-house);
+  line-height: 1.5;
   color: var(--ink-muted);
 }
 
@@ -492,7 +483,6 @@ body {
     --fs-hero: 2.5rem;
     --fs-ornament: 2rem;
     --fs-title: 1.6rem;
-    --tracking-eyebrow: 0.2em;
   }
   .invitation-wrapper {
     padding-inline: 1.25rem;
