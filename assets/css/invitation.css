@@ -8,6 +8,16 @@
   --accent-gold: #73572E;
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Spectral', Georgia, serif;
+  /* Type scale: Cormorant for names and titles, Spectral for text and labels */
+  --fs-hero: 3.5rem;
+  --fs-ornament: 2.5rem;
+  --fs-title: 1.75rem;
+  --fs-subtitle: 1.3rem;
+  --fs-body: 1.15rem;
+  --fs-small: 0.95rem;
+  --fs-label: 0.875rem;
+  --tracking-label: 0.18em;
+  --tracking-eyebrow: 0.26em;
   --transition: all 0.25s ease;
   --space-detail: 0.5rem;
   --space-content: 1.5rem;
@@ -76,17 +86,17 @@ body {
 }
 
 .eyebrow {
-  font-size: 0.9rem;
+  font-size: var(--fs-label);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.28em;
+  letter-spacing: var(--tracking-eyebrow);
   color: var(--ink-muted);
   margin-bottom: var(--space-content);
 }
 
 .couple-names {
   font-family: var(--font-display);
-  font-size: 3.5rem;
+  font-size: var(--fs-hero);
   line-height: 1.15;
   font-weight: 500;
   color: var(--ink-charcoal);
@@ -98,21 +108,18 @@ body {
   max-width: 480px;
   margin: var(--space-detail) auto 0;
   font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-style: italic;
-  line-height: 1.5;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-size: var(--fs-subtitle);
+  line-height: 1.4;
+  font-weight: 500;
   color: var(--ink-soft);
 }
 
 .family-house {
   display: block;
-  margin-top: 0.2rem;
+  margin-top: 0.15rem;
   font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
+  font-size: var(--fs-small);
+  font-weight: 400;
   line-height: 1.5;
   color: var(--ink-muted);
 }
@@ -120,14 +127,14 @@ body {
 .couple-names .ampersand {
   display: block;
   font-style: italic;
-  font-size: 2.5rem;
+  font-size: var(--fs-ornament);
   color: var(--accent-gold);
   margin: var(--space-detail) 0;
   font-weight: 400;
 }
 
 .invitation-note {
-  font-size: 1.2rem;
+  font-size: var(--fs-body);
   color: var(--ink-soft);
   max-width: 480px;
   margin: 0 auto var(--space-section);
@@ -213,26 +220,28 @@ body {
 
 .card-lead {
   font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.25rem;
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: 1.4;
   color: var(--ink-muted);
   margin-bottom: 0.15rem;
 }
 
 .date-main {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: var(--fs-title);
   font-weight: 600;
+  line-height: 1.3;
+  font-variant-numeric: lining-nums;
   color: var(--ink-charcoal);
-  letter-spacing: 0.05em;
 }
 
 .time-sub {
-  font-size: 0.95rem;
+  font-size: var(--fs-label);
   font-weight: 500;
   color: var(--ink-soft);
   text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: var(--tracking-label);
   margin-top: var(--space-detail);
 }
 
@@ -254,14 +263,15 @@ body {
   font-size: 2rem;
   font-weight: 600;
   line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
   color: var(--ink-charcoal);
 }
 
 .countdown-lbl {
-  font-size: 0.8rem;
+  font-size: var(--fs-label);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: var(--tracking-label);
   color: var(--ink-muted);
   margin-top: var(--space-detail);
 }
@@ -271,10 +281,10 @@ body {
   background: transparent;
   border: 1px solid var(--line-subtle);
   padding: 0.6rem 1.2rem;
-  font-size: 0.85rem;
+  font-size: var(--fs-label);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: var(--tracking-label);
   color: var(--ink-soft);
   font-family: var(--font-body);
   cursor: pointer;
@@ -294,10 +304,9 @@ body {
 /* Itinerary */
 .section-title {
   font-family: var(--font-display);
-  font-size: 1.6rem;
+  font-size: var(--fs-title);
   color: var(--ink-charcoal);
-  font-weight: 400;
-  letter-spacing: 0.05em;
+  font-weight: 600;
   margin-bottom: var(--space-content);
 }
 
@@ -326,38 +335,40 @@ body {
 
 .itinerary-time {
   font-family: var(--font-display);
-  font-size: 1.15rem;
-  font-weight: 500;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  font-variant-numeric: lining-nums;
   color: var(--accent-gold);
   min-width: 110px;
   flex-shrink: 0;
 }
 
 .itinerary-name {
-  font-size: 1.05rem;
+  font-size: var(--fs-body);
   color: var(--ink-charcoal);
   font-weight: 500;
   margin-bottom: 0.25rem;
 }
 
 .itinerary-sub {
-  font-size: 0.9rem;
+  font-size: var(--fs-small);
   color: var(--ink-muted);
 }
 
 /* Venue */
 .venue-name {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: var(--fs-title);
   font-weight: 600;
+  line-height: 1.3;
   color: var(--ink-charcoal);
   margin-bottom: var(--space-detail);
 }
 
 .venue-address {
   white-space: pre-line;
-  font-size: 1.1rem;
-  font-weight: 500;
+  font-size: var(--fs-body);
+  font-weight: 400;
   color: var(--ink-soft);
   line-height: 1.6;
   margin-bottom: var(--space-content);
@@ -393,10 +404,10 @@ body {
   background-color: var(--ink-charcoal);
   color: #FCFAF6;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: var(--fs-label);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.18em;
+  letter-spacing: var(--tracking-label);
   font-family: var(--font-body);
   cursor: pointer;
   transition: var(--transition);
@@ -414,15 +425,27 @@ body {
   gap: 0.75rem;
 }
 
-.venue-actions .btn-directions {
-  min-width: 15rem;
+.venue-actions .btn-directions,
+.calendar-picker {
+  width: 21rem;
+  max-width: 100%;
   justify-content: center;
+}
+
+.calendar-picker .btn-directions {
+  width: 100%;
 }
 
 .calendar-options {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   gap: 0.75rem;
+}
+
+.calendar-options .btn-cal {
+  width: 100%;
+  padding: 0.7rem 1.6rem;
+  justify-content: center;
 }
 
 .calendar-picker [hidden] {
@@ -433,17 +456,30 @@ body {
   display: none !important;
 }
 
+.eyebrow,
+.family-house,
+.invitation-note,
+.venue-name,
+.venue-address {
+  text-wrap: balance;
+}
+
+.name-unit {
+  display: inline-block;
+  max-width: 100%;
+}
+
 @media (max-width: 640px) {
   :root {
     --space-content: 1.25rem;
     --space-section: 2.5rem;
     --space-page: 4rem;
+    --fs-hero: 2.5rem;
+    --fs-ornament: 2rem;
+    --fs-title: 1.6rem;
   }
   .invitation-wrapper {
     padding-inline: 1.25rem;
-  }
-  .couple-names {
-    font-size: 2.5rem;
   }
   .itinerary-item {
     flex-direction: column;

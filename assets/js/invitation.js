@@ -41,6 +41,16 @@
     return element;
   }
 
+  // Let a parents' line wrap only between the two names, before the "&".
+  ['uiGroomParents', 'uiBrideParents'].forEach(id => {
+    const [first, ...rest] = byId(id).textContent.split(' & ');
+    if (!rest.length) return;
+    byId(id).replaceChildren(
+      createElement('span', 'name-unit', first), ' ',
+      createElement('span', 'name-unit', '& ' + rest.join(' & '))
+    );
+  });
+
   byId('uiItinerary').replaceChildren(...config.itinerary.map(item => {
     const row = createElement('li', 'itinerary-item');
     const details = createElement('div', 'itinerary-details');
