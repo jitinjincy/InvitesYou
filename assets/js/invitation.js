@@ -45,10 +45,9 @@
   ['uiGroomParents', 'uiBrideParents'].forEach(id => {
     const [first, ...rest] = byId(id).textContent.split(' & ');
     if (!rest.length) return;
-    byId(id).replaceChildren(
-      createElement('span', 'name-unit', first), ' ',
-      createElement('span', 'name-unit', '& ' + rest.join(' & '))
-    );
+    const second = createElement('span', 'name-unit');
+    second.append(createElement('span', 'amp', '&'), ' ' + rest.join(' & '));
+    byId(id).replaceChildren(createElement('span', 'name-unit', first), ' ', second);
   });
 
   byId('uiItinerary').replaceChildren(...config.itinerary.map(item => {
