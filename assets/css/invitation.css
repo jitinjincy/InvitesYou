@@ -220,15 +220,6 @@ body {
   margin-top: var(--space-detail);
 }
 
-.toggle-cue {
-  display: inline-block;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--accent-gold);
-  margin-top: 1rem;
-}
-
 /* Calendar buttons */
 .calendar-actions {
   display: flex;
