@@ -34,6 +34,14 @@
   initializeMapLinks([byId('uiMapLink'), byId('uiDirectionsLink')], config.venue.directionsUrl);
   byId('googleCalBtn').href = getGoogleCalendarUrl(calendarEvent);
 
+  // ?from=her shows the bride's details first; anything else keeps the groom first.
+  const from = new URLSearchParams(window.location.search).get('from');
+  if (from === 'her') {
+    const names = document.querySelector('.couple-names');
+    names.prepend(byId('uiBride'), byId('uiBrideParents'), byId('uiBrideHouse'));
+    names.append(byId('uiGroom'), byId('uiGroomParents'), byId('uiGroomHouse'));
+  }
+
   function createElement(tag, className, textContent) {
     const element = document.createElement(tag);
     element.className = className;
