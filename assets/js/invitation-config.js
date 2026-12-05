@@ -5,8 +5,7 @@ const INVITATION_DEFAULTS = {
   groom: "Jitin Jacob Gigi",
   groomParents: "son of Gigi Jacob Puthettu & Mariamma Thomas Kulathumkal",
   bride: "Jincy Mathew",
-  brideParents: "daughter of Mathukkutty Muttathukunnel & Jancy",
-  valediction: "We eagerly await celebrating this day in your gracious company."
+  brideParents: "daughter of Mathukkutty Muttathukunnel & Jancy"
 };
 
 const WEDDING_CONFIG = {

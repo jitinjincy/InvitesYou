@@ -74,39 +74,45 @@
     </div>
 
     <!-- Interactive Date / Countdown Box -->
-    <div class="interactive-date-card" id="dateToggleCard" role="button" tabindex="0">
+    <div class="interactive-date-card">
 
-      <!-- Date View (Default) -->
-      <div id="dateView">
-        <div class="date-main" id="uiDateMain"></div>
-        <div class="time-sub" id="uiTimeSub"></div>
-      </div>
+      <div class="date-toggle" id="dateToggle" role="button" tabindex="0">
+        <!-- Date View (Default) -->
+        <div id="dateView">
+          <div class="date-main" id="uiDateMain"></div>
+          <div class="time-sub" id="uiTimeSub" hidden></div>
+        </div>
 
-      <!-- Live Countdown View (Hidden by default) -->
-      <div id="countdownView" class="hidden">
-        <div class="countdown-grid">
-          <div class="countdown-cell">
-            <span class="countdown-num" id="cdDays">00</span>
-            <span class="countdown-lbl">Days</span>
-          </div>
-          <div class="countdown-cell">
-            <span class="countdown-num" id="cdHours">00</span>
-            <span class="countdown-lbl">Hours</span>
-          </div>
-          <div class="countdown-cell">
-            <span class="countdown-num" id="cdMinutes">00</span>
-            <span class="countdown-lbl">Mins</span>
-          </div>
-          <div class="countdown-cell">
-            <span class="countdown-num" id="cdSeconds">00</span>
-            <span class="countdown-lbl">Secs</span>
+        <!-- Live Countdown View (Hidden by default) -->
+        <div id="countdownView" class="hidden">
+          <div class="countdown-grid">
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdDays">00</span>
+              <span class="countdown-lbl">Days</span>
+            </div>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdHours">00</span>
+              <span class="countdown-lbl">Hours</span>
+            </div>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdMinutes">00</span>
+              <span class="countdown-lbl">Mins</span>
+            </div>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdSeconds">00</span>
+              <span class="countdown-lbl">Secs</span>
+            </div>
           </div>
         </div>
       </div>
 
-    </div>
+      <div class="hairline-divider"></div>
+      <a class="venue-summary" id="venueSummaryLink" href="#venueActions">
+        <h2 class="venue-name" id="uiVenueName"></h2>
+        <p class="venue-address" id="uiVenueAddress"></p>
+      </a>
 
-    <div class="hairline-divider"></div>
+    </div>
 
     <!-- Order of Events (hidden) -->
     <div hidden>
@@ -117,18 +123,14 @@
     </div>
 
     <!-- Venue & Location Details -->
-    <h2 class="section-title">The Venue</h2>
     <div class="venue-block">
-      <h3 class="venue-name" id="uiVenueName"></h3>
-      <p class="venue-address" id="uiVenueAddress"></p>
-
       <figure class="venue-locator">
         <a id="uiMapLink" href="#" target="_blank" rel="noopener noreferrer">
           <img id="uiVenueMap" width="560" height="400" loading="lazy" alt="">
         </a>
       </figure>
 
-      <div class="venue-actions">
+      <div class="venue-actions" id="venueActions">
         <a href="#" id="uiDirectionsLink" class="btn-directions" target="_blank" rel="noopener noreferrer">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
           Get Directions
@@ -146,9 +148,6 @@
         </div>
       </div>
     </div>
-
-    <!-- Valediction -->
-    <p class="valediction" id="uiValediction"></p>
 
   </main>
 

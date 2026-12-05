@@ -21,8 +21,7 @@
     uiDateMain: config.dateMain,
     uiTimeSub: config.timeSub,
     uiVenueName: config.venue.name,
-    uiVenueAddress: config.venue.addressDisplay || config.venue.address,
-    uiValediction: config.valediction
+    uiVenueAddress: config.venue.addressDisplay || config.venue.address
   };
   Object.entries(text).forEach(([id, value]) => {
     byId(id).textContent = value;
@@ -51,7 +50,7 @@
     return row;
   }));
 
-  const dateCard = byId('dateToggleCard');
+  const dateToggle = byId('dateToggle');
   const dateView = byId('dateView');
   const countdownView = byId('countdownView');
   const countdownFields = ['cdDays', 'cdHours', 'cdMinutes', 'cdSeconds'].map(byId);
@@ -83,12 +82,18 @@
     }
   }
 
-  dateCard.addEventListener('click', toggleCountdown);
-  dateCard.addEventListener('keydown', event => {
+  dateToggle.addEventListener('click', toggleCountdown);
+  dateToggle.addEventListener('keydown', event => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
       toggleCountdown();
     }
+  });
+
+  byId('venueSummaryLink').addEventListener('click', event => {
+    event.preventDefault();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    byId('venueActions').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
   });
 
   const calendarToggle = byId('calendarToggle');

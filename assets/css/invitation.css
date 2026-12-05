@@ -163,7 +163,6 @@ body {
   background: var(--surface-alt);
   border: 1px solid var(--line-subtle);
   padding: var(--space-content);
-  cursor: pointer;
   margin: 0 auto;
   max-width: 500px;
   transition: var(--transition);
@@ -173,6 +172,32 @@ body {
 .interactive-date-card:hover {
   border-color: var(--accent-gold);
   background: rgba(246, 243, 237, 0.9);
+}
+
+.date-toggle,
+.venue-summary {
+  display: block;
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+.date-toggle:focus-visible,
+.venue-summary:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 4px;
+}
+
+.interactive-date-card .hairline-divider {
+  margin: var(--space-content) auto;
+}
+
+.interactive-date-card .venue-address {
+  margin-bottom: 0;
+}
+
+.venue-block {
+  margin-top: var(--space-content);
 }
 
 .date-main {
@@ -378,13 +403,6 @@ body {
 
 .calendar-picker [hidden] {
   display: none;
-}
-
-.valediction {
-  margin-top: var(--space-section);
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  color: var(--ink-soft);
 }
 
 .hidden {
