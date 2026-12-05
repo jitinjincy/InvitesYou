@@ -81,7 +81,7 @@ const ENGAGEMENT_CONFIG = {
   ],
   venue: {
     name: "St. Thomas Syro-Malabar Church",
-    address: "Anakkara Road, Kalladathur, Anakkara\nKerala 685512",
+    address: "Anakkara, Idukki\nKerala 685512",
     mapSketchSrc: "assets/svg/engagement-locator.svg",
     mapSketchAlt: "Illustrated area locator for St. Thomas Syro-Malabar Church in Anakkara, distinguishing the main Munnar-Kumily highway from the narrower Anakkara Road, with Puttady, Chellarcovil and Kumily marked. Not to scale.",
     directionsUrl: "https://maps.google.com/maps?cid=12303846520093016879"
