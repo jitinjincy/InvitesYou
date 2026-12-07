@@ -1,25 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 32 320 230">
+  <title>St. Thomas Church, Anakkara</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      g > * {
+      #drawing > * {
         stroke-dasharray: 1;
         stroke-dashoffset: 1;
         animation: draw 0.48s ease-out both;
       }
-      g > :nth-child(2) { animation-delay: 0.36s; }
-      g > :nth-child(3) { animation-delay: 0.72s; }
-      g > :nth-child(4) { animation-delay: 1.08s; }
-      g > :nth-child(5) { animation-delay: 1.44s; }
+      #drawing > :nth-child(2) { animation-delay: 0.36s; }
+      #drawing > :nth-child(3) { animation-delay: 0.72s; }
+      #drawing > :nth-child(4) { animation-delay: 1.08s; }
+      #drawing > :nth-child(5) { animation-delay: 1.44s; }
       @keyframes draw {
         to { stroke-dashoffset: 0; }
       }
     }
   </style>
-  <g fill="none" stroke="#73572e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path pathLength="1" d="M75 240q-1-49 0-99 41-36 85-69 44 32 85 69 1 50 0 99M66 145q46-40 94-78 48 37 94 78"/>
-    <path pathLength="1" d="M160 67V43m-8 9h16"/>
-    <path pathLength="1" d="M145 132v-12a15 15 0 0 1 30 0v12z"/>
-    <path pathLength="1" d="M139 240v-51a21 21 0 0 1 42 0v51"/>
-    <path pathLength="1" d="M57 241h206"/>
+  <g id="drawing" fill="none" stroke="#73572e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path pathLength="1" d="M136 56V43m-5 5h10M116 88l20-29 20 29-3 5-17-24-17 24z"/>
+      <path pathLength="1" d="M120 91v35l16 5 16-5V91M116 126l20 6 20-6v8l-20 6-20-6z"/>
+      <path pathLength="1" d="M125 117V99q3-10 7 0v19m8 0V99q4-10 7 0v18"/>
+      <path pathLength="1" d="M120 135v32m32-32v32M125 160v-13q5-10 11 0v16m5-2v-14q4-8 7 0v13"/>
+    </g>
+    <g>
+      <path pathLength="1" d="M91 117v-9m-4 4h8M78 134l13-21 13 21-2 4-11-17-11 17z"/>
+      <path pathLength="1" d="M81 136v22l10 4 10-4v-22M78 158l13 5 13-5v7l-13 5-13-5z"/>
+      <path pathLength="1" d="M85 154v-11q2-6 4 0v12m5 0v-12q2-6 4 0v11"/>
+      <path pathLength="1" d="M81 167v53l10 4 11-4v-53M85 216v-35q5-10 11 0v35"/>
+    </g>
+    <g>
+      <path pathLength="1" d="M180 117v-9m-4 4h8M167 134l13-21 13 21-2 4-11-17-11 17z"/>
+      <path pathLength="1" d="M170 136v22l10 4 10-4v-22M167 158l13 5 13-5v7l-13 5-13-5z"/>
+      <path pathLength="1" d="M174 154v-11q2-6 4 0v12m5 0v-12q2-6 4 0v11"/>
+      <path pathLength="1" d="M169 167v53l11 4 11-4v-53M174 216v-35q5-10 11 0v35"/>
+    </g>
+    <g>
+      <path pathLength="1" d="M191 154l28-17 46 28-28 17-44-20M193 162l44 28 28-17v-8M237 190v30l-46 6"/>
+      <path pathLength="1" d="M199 169v47m9-41v40m9-34v33m9-27v26"/>
+      <path pathLength="1" d="M102 167l18-14m32 0 17 14M102 171l18-13m32 0 17 13"/>
+      <path pathLength="1" d="M102 171v49m67-49v49M102 220l12 4m44 0 11-4"/>
+    </g>
+    <g>
+      <path pathLength="1" d="M116 194l20-11 20 11 10 11-10 5h-40l-10-5z"/>
+      <path pathLength="1" d="M113 204l23-12 23 12M106 205v7l10 5h40l10-5v-7"/>
+      <path pathLength="1" d="M116 217v13m40-13v13M110 231h52M104 235q32 4 64 0"/>
+      <path pathLength="1" d="M121 214v-5m8 6v-5m14 5v-5m8 4v-5"/>
+      <path pathLength="1" d="M73 229l18 3 13-2m64 0 12 3 56-10"/>
+    </g>
   </g>
 </svg>
