@@ -10,6 +10,11 @@ const INVITATION_DEFAULTS = {
   brideHouse: "Muttathukunnel House, Anakkara, Idukki"
 };
 
+const CELEBRATIONS_CONFIG = {
+  ...INVITATION_DEFAULTS,
+  invitationNote: "invite you to celebrate our engagement and the holy sacrament of our marriage, and be part of our journey together."
+};
+
 const WEDDING_CONFIG = {
   ...INVITATION_DEFAULTS,
   invitationNote: "invite you to celebrate the holy sacrament of our marriage and be part of our journey together.",

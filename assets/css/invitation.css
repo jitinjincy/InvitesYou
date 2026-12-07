@@ -466,6 +466,25 @@ body {
   max-width: 100%;
 }
 
+/* Combined invitation: events side by side, rows aligned across columns */
+.event-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--space-content);
+}
+
+.event-section {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  min-width: 0;
+}
+
+.event-columns .venue-actions .btn-directions,
+.event-columns .calendar-picker {
+  width: 100%;
+}
+
 .parent-names .amp {
   font-family: var(--font-display);
   font-style: italic;
@@ -493,5 +512,31 @@ body {
   }
   .itinerary-time {
     min-width: auto;
+  }
+  .event-columns {
+    --fs-title: 1.3rem;
+    --fs-body: 1rem;
+    column-gap: 0.75rem;
+  }
+  .event-columns .interactive-date-card {
+    padding: 1rem 0.5rem;
+  }
+  .event-columns .btn-directions,
+  .event-columns .calendar-options .btn-cal {
+    padding: 0.7rem 0.5rem;
+    letter-spacing: 0.06em;
+    text-align: center;
+  }
+  .event-columns .btn-directions svg {
+    display: none;
+  }
+  .event-columns .date-main {
+    text-wrap: balance;
+  }
+  .event-columns .countdown-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0.75rem 1rem;
+    justify-content: center;
   }
 }
